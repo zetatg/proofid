@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProofID: is this file what it claims to be?</title>
+<meta name="description" content="Check photos and PDFs for Content Credentials, digital signatures, metadata edits and cloned pixels. Sign your own files. Everything runs in your browser.">
+<link rel="icon" href="logo.svg">
+<link rel="stylesheet" href="style.css">
+<script>try { const t = localStorage.getItem("proofid.theme"); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#verify" aria-label="ProofID home">
+    <img src="logo.svg" alt="" width="40" height="40">
+    <span><b>ProofID</b><small>forensic desk</small></span>
+  </a>
+  <nav class="tabs" role="tablist">
+    <a role="tab" href="#verify" data-tab="verify">Verify</a>
+    <a role="tab" href="#sign" data-tab="sign">Sign</a>
+    <a role="tab" href="#registry" data-tab="registry">Registry</a>
+  </nav>
+  <button class="theme" id="theme" type="button" title="Switch between paper and darkroom">
+    <span class="sw-paper">Darkroom</span><span class="sw-dark">Paper</span>
+  </button>
+</header>
+
+<main>
+  <!-- VERIFY -->
+  <section id="tab-verify" class="tab" hidden>
+    <div class="intro">
+      <h1>Is this file what it claims to be?</h1>
+      <p>Drop a photo or a PDF. ProofID reads its Content Credentials and digital signatures, looks for editing traces in the metadata and the pixels, and checks the public registry. Nothing is uploaded.</p>
+    </div>
+    <label class="drop" id="drop">
+      <input type="file" id="pick" multiple accept="image/*,.pdf,.proof,application/pdf">
+      <span class="drop-in">
+        <span class="drop-title">Drop the evidence here</span>
+        <span class="drop-sub">JPEG, PNG, WebP, HEIC or PDF. Add its <code>.proof</code> file too, if you have one.</span>
+        <span class="btn">Choose a file</span>
+      </span>
+    </label>
+    <div class="samples">
+      <span class="label">Or open a sample case</span>
+      <div class="chips" id="samples"></div>
+    </div>
+    <div id="case"></div>
+  </section>
+
+  <!-- SIGN -->
+  <section id="tab-sign" class="tab" hidden>
+    <div class="intro">
+      <h1>Sign your own files</h1>
+      <p>Make a <code>.proof</code> for a photo, a diploma or any file. Anyone can then check that the file is exactly the one you signed, and that you signed it. Your key stays in this browser.</p>
+    </div>
+    <div class="grid2">
+      <div class="card" id="keycard"></div>
+      <div class="card" id="signcard"></div>
+    </div>
+    <div id="signed"></div>
+  </section>
+
+  <!-- REGISTRY -->
+  <section id="tab-registry" class="tab" hidden>
+    <div class="intro">
+      <h1>Public registry</h1>
+      <p>Proofs published by the people who run this page. Every file you verify is looked up here automatically. To add yours, sign a file, then run <code>proofid registry add file.proof</code> in the repository and push.</p>
+    </div>
+    <input class="search" id="regsearch" type="search" placeholder="Search by name, signer or SHA-256">
+    <div id="reglist"></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>ProofID 1.0 · runs entirely in your browser · <a href="https://github.com/zetatg/proofid">source</a></span>
+  <span>A verdict is evidence, not a ruling. Read the reasons.</span>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

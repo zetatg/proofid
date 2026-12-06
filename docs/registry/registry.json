@@ -1,0 +1,30 @@
+{
+  "proofid-registry": 1,
+  "signers": [
+    {
+      "id": "9954ff4068c6fbf1",
+      "name": "ProofID demo key",
+      "key": "cAkAuIx1DMmSfXb_dCp9FYNgMCutbFw4OJe3mdzLy04",
+      "added": "2026-12-07",
+      "url": "https://github.com/zetatg/proofid"
+    }
+  ],
+  "proofs": [
+    {
+      "proofid": 1,
+      "file": {
+        "name": "registered.jpg",
+        "size": 32751,
+        "sha256": "f4959cb7aca9cdd15717f63b52ab5b60f173e4638d882f35b34400a7b70c9ecf"
+      },
+      "signer": {
+        "name": "ProofID demo key",
+        "key": "cAkAuIx1DMmSfXb_dCp9FYNgMCutbFw4OJe3mdzLy04",
+        "id": "9954ff4068c6fbf1"
+      },
+      "signed_at": "2026-12-07T09:00:00Z",
+      "note": "Sample entry: shows how a registered file looks. Replace with your own key.",
+      "sig": "_qCK52kAZff8O-w-50Hi8bJ80PhAm4wpr6_bXomaPK3NrrAvH7UxFpgrrQ2b7mDTtEBtw73doLXITzUiKfq-Ag"
+    }
+  ]
+}

@@ -1,0 +1,2950 @@
+{
+ "c2pa": {
+  "ai-sd.png": {
+   "present": false
+  },
+  "c2pa-ai.jpg": {
+   "actions": [
+    {
+     "action": "created",
+     "agent": "Test Image Model",
+     "source": "trainedAlgorithmicMedia",
+     "when": null
+    },
+    {
+     "action": "converted",
+     "agent": "Test Exporter",
+     "source": null,
+     "when": null
+    }
+   ],
+   "ai_generated": true,
+   "alg": "ES256",
+   "assertions": {
+    "bad": 0,
+    "ok": 3
+   },
+   "authors": [],
+   "chain": 2,
+   "data_hash": "match",
+   "generator": "ProofID-fixtures/1.0",
+   "ingredients": [
+    {
+     "relationship": "inputTo",
+     "title": "prompt-reference.png"
+    }
+   ],
+   "manifests": 1,
+   "present": true,
+   "signature": "valid",
+   "signer": {
+    "curve": "P-256",
+    "is_ca": false,
+    "issuer": {
+     "C": "KZ",
+     "CN": "ProofID Test Root CA",
+     "O": "ProofID Test"
+    },
+    "key_alg": "EC",
+    "not_after": 2111443200,
+    "not_before": 1793491200,
+    "self_signed": false,
+    "serial": "3e152d6b21c587d3c7174cad6d3f57fd48bc201a",
+    "sig_alg": "ecdsa-with-SHA256",
+    "subject": {
+     "C": "KZ",
+     "CN": "ProofID Test Camera",
+     "O": "ProofID Test Devices"
+    }
+   },
+   "timestamped": false,
+   "title": "c2pa-ai.jpg"
+  },
+  "c2pa-camera.jpg": {
+   "actions": [
+    {
+     "action": "created",
+     "agent": "ProofID Test Camera",
+     "source": "digitalCapture",
+     "when": "2026-11-28T09:14:02Z"
+    }
+   ],
+   "ai_generated": false,
+   "alg": "ES256",
+   "assertions": {
+    "bad": 0,
+    "ok": 3
+   },
+   "authors": [
+    "Aigerim Test"
+   ],
+   "chain": 2,
+   "data_hash": "match",
+   "generator": "ProofID-fixtures/1.0",
+   "ingredients": [],
+   "manifests": 1,
+   "present": true,
+   "signature": "valid",
+   "signer": {
+    "curve": "P-256",
+    "is_ca": false,
+    "issuer": {
+     "C": "KZ",
+     "CN": "ProofID Test Root CA",
+     "O": "ProofID Test"
+    },
+    "key_alg": "EC",
+    "not_after": 2111443200,
+    "not_before": 1793491200,
+    "self_signed": false,
+    "serial": "3e152d6b21c587d3c7174cad6d3f57fd48bc201a",
+    "sig_alg": "ecdsa-with-SHA256",
+    "subject": {
+     "C": "KZ",
+     "CN": "ProofID Test Camera",
+     "O": "ProofID Test Devices"
+    }
+   },
+   "timestamped": false,
+   "title": "c2pa-camera.jpg"
+  },
+  "c2pa-forged.jpg": {
+   "actions": [
+    {
+     "action": "created",
+     "agent": "ProofID Test Camera",
+     "source": "digitalCapture",
+     "when": "2026-11-28T09:14:02Z"
+    }
+   ],
+   "ai_generated": false,
+   "alg": "ES256",
+   "assertions": {
+    "bad": 0,
+    "ok": 3
+   },
+   "authors": [
+    "Aigerim Test"
+   ],
+   "chain": 2,
+   "data_hash": "match",
+   "generator": "ProofID-fixtures/9.9",
+   "ingredients": [],
+   "manifests": 1,
+   "present": true,
+   "signature": "invalid",
+   "signer": {
+    "curve": "P-256",
+    "is_ca": false,
+    "issuer": {
+     "C": "KZ",
+     "CN": "ProofID Test Root CA",
+     "O": "ProofID Test"
+    },
+    "key_alg": "EC",
+    "not_after": 2111443200,
+    "not_before": 1793491200,
+    "self_signed": false,
+    "serial": "3e152d6b21c587d3c7174cad6d3f57fd48bc201a",
+    "sig_alg": "ecdsa-with-SHA256",
+    "subject": {
+     "C": "KZ",
+     "CN": "ProofID Test Camera",
+     "O": "ProofID Test Devices"
+    }
+   },
+   "timestamped": false,
+   "title": "c2pa-camera.jpg"
+  },
+  "c2pa-tampered.jpg": {
+   "actions": [
+    {
+     "action": "created",
+     "agent": "ProofID Test Camera",
+     "source": "digitalCapture",
+     "when": "2026-11-28T09:14:02Z"
+    }
+   ],
+   "ai_generated": false,
+   "alg": "ES256",
+   "assertions": {
+    "bad": 0,
+    "ok": 3
+   },
+   "authors": [
+    "Aigerim Test"
+   ],
+   "chain": 2,
+   "data_hash": "mismatch",
+   "generator": "ProofID-fixtures/1.0",
+   "ingredients": [],
+   "manifests": 1,
+   "present": true,
+   "signature": "valid",
+   "signer": {
+    "curve": "P-256",
+    "is_ca": false,
+    "issuer": {
+     "C": "KZ",
+     "CN": "ProofID Test Root CA",
+     "O": "ProofID Test"
+    },
+    "key_alg": "EC",
+    "not_after": 2111443200,
+    "not_before": 1793491200,
+    "self_signed": false,
+    "serial": "3e152d6b21c587d3c7174cad6d3f57fd48bc201a",
+    "sig_alg": "ecdsa-with-SHA256",
+    "subject": {
+     "C": "KZ",
+     "CN": "ProofID Test Camera",
+     "O": "ProofID Test Devices"
+    }
+   },
+   "timestamped": false,
+   "title": "c2pa-camera.jpg"
+  },
+  "c2pa.png": {
+   "actions": [
+    {
+     "action": "created",
+     "agent": "ProofID Test Camera",
+     "source": "digitalCapture",
+     "when": "2026-11-28T09:14:02Z"
+    }
+   ],
+   "ai_generated": false,
+   "alg": "ES256",
+   "assertions": {
+    "bad": 0,
+    "ok": 3
+   },
+   "authors": [
+    "Aigerim Test"
+   ],
+   "chain": 2,
+   "data_hash": "match",
+   "generator": "ProofID-fixtures/1.0",
+   "ingredients": [],
+   "manifests": 1,
+   "present": true,
+   "signature": "valid",
+   "signer": {
+    "curve": "P-256",
+    "is_ca": false,
+    "issuer": {
+     "C": "KZ",
+     "CN": "ProofID Test Root CA",
+     "O": "ProofID Test"
+    },
+    "key_alg": "EC",
+    "not_after": 2111443200,
+    "not_before": 1793491200,
+    "self_signed": false,
+    "serial": "3e152d6b21c587d3c7174cad6d3f57fd48bc201a",
+    "sig_alg": "ecdsa-with-SHA256",
+    "subject": {
+     "C": "KZ",
+     "CN": "ProofID Test Camera",
+     "O": "ProofID Test Devices"
+    }
+   },
+   "timestamped": false,
+   "title": "c2pa.png"
+  },
+  "copymove.jpg": {
+   "present": false
+  },
+  "exif-camera.jpg": {
+   "present": false
+  },
+  "exif-edited.jpg": {
+   "present": false
+  },
+  "plain.jpg": {
+   "present": false
+  },
+  "plain.png": {
+   "present": false
+  },
+  "spliced.jpg": {
+   "present": false
+  },
+  "texture.jpg": {
+   "present": false
+  }
+ },
+ "check": {
+  "ai-sd.png": {
+   "c2pa": {
+    "present": false
+   },
+   "file": {
+    "format": "PNG",
+    "kind": "image",
+    "name": "ai-sd.png",
+    "sha256": "c6b27490df86cba241b6adc6a3830fdea48d0e536495b80b94d9f8bd60724bf3",
+    "size": 246546
+   },
+   "meta": {
+    "exif": {},
+    "flags": [
+     {
+      "code": "ai",
+      "level": "high",
+      "text": "AI generator traces: parameters text chunk"
+     }
+    ],
+    "format": "PNG",
+    "jpeg": null,
+    "pixels": [
+     640,
+     427
+    ],
+    "text": {
+     "parameters": "a cozy cabin in the mountains, golden hour\nSteps: 30, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 1234567, Model: sdxl_base_1.0"
+    },
+    "thumbnail": null,
+    "xmp": null
+   },
+   "registry": [],
+   "verdict": {
+    "headline": "Marked as made by AI",
+    "reasons": [
+     {
+      "level": "bad",
+      "text": "AI generator traces: parameters text chunk"
+     }
+    ],
+    "stamp": "AI-GENERATED"
+   }
+  },
+  "c2pa-ai.jpg": {
+   "c2pa": {
+    "actions": [
+     {
+      "action": "created",
+      "agent": "Test Image Model",
+      "source": "trainedAlgorithmicMedia",
+      "when": null
+     },
+     {
+      "action": "converted",
+      "agent": "Test Exporter",
+      "source": null,
+      "when": null
+     }
+    ],
+    "ai_generated": true,
+    "alg": "ES256",
+    "assertions": {
+     "bad": 0,
+     "ok": 3
+    },
+    "authors": [],
+    "chain": 2,
+    "data_hash": "match",
+    "generator": "ProofID-fixtures/1.0",
+    "ingredients": [
+     {
+      "relationship": "inputTo",
+      "title": "prompt-reference.png"
+     }
+    ],
+    "manifests": 1,
+    "present": true,
+    "signature": "valid",
+    "signer": {
+     "curve": "P-256",
+     "is_ca": false,
+     "issuer": {
+      "C": "KZ",
+      "CN": "ProofID Test Root CA",
+      "O": "ProofID Test"
+     },
+     "key_alg": "EC",
+     "not_after": 2111443200,
+     "not_before": 1793491200,
+     "self_signed": false,
+     "serial": "3e152d6b21c587d3c7174cad6d3f57fd48bc201a",
+     "sig_alg": "ecdsa-with-SHA256",
+     "subject": {
+      "C": "KZ",
+      "CN": "ProofID Test Camera",
+      "O": "ProofID Test Devices"
+     }
+    },
+    "timestamped": false,
+    "title": "c2pa-ai.jpg"
+   },
+   "file": {
+    "format": "JPEG",
+    "kind": "image",
+    "name": "c2pa-ai.jpg",
+    "sha256": "ff27633a9a3a9971199df10f1403cfa8b37fee39dc4342248f0bd79518178f50",
+    "size": 26101
+   },
+   "meta": {
+    "exif": {},
+    "flags": [
+     {
+      "code": "none",
+      "level": "info",
+      "text": "No camera metadata. Normal for screenshots, messenger downloads and exports; it neither proves nor disproves anything"
+     }
+    ],
+    "format": "JPEG",
+    "jpeg": {
+     "adobe": false,
+     "comments": [],
+     "progressive": false,
+     "quality": 88,
+     "standard_tables": true,
+     "tables": 2
+    },
+    "pixels": [
+     640,
+     427
+    ],
+    "text": {},
+    "thumbnail": null,
+    "xmp": null
+   },
+   "pixels": {
+    "copymove": {
+     "blocks": 1649,
+     "found": false,
+     "votes": 2
+    },
+    "ela": {
+     "box": [
+      128,
+      128,
+      400,
+      320
+     ],
+     "cells": 600,
+     "mean": 1.533,
+     "outliers": 6
+    },
+    "height": 320,
+    "width": 480
+   },
+   "registry": [],
+   "verdict": {
+    "headline": "Marked as made by AI",
+    "reasons": [
+     {
+      "level": "bad",
+      "text": "The Content Credentials say this was generated by AI (Test Image Model)"
+     },
+     {
+      "level": "good",
+      "text": "Content Credentials signed by ProofID Test Camera, issued by ProofID Test Root CA"
+     },
+     {
+      "level": "info",
+      "text": "The signer's name comes from their certificate. ProofID does not check it against an official trust list"
+     }
+    ],
+    "stamp": "AI-GENERATED"
+   }
+  },
+  "c2pa-camera.jpg": {
+   "c2pa": {
+    "actions": [
+     {
+      "action": "created",
+      "agent": "ProofID Test Camera",
+      "source": "digitalCapture",
+      "when": "2026-11-28T09:14:02Z"
+     }
+    ],
+    "ai_generated": false,
+    "alg": "ES256",
+    "assertions": {
+     "bad": 0,
+     "ok": 3
+    },
+    "authors": [
+     "Aigerim Test"
+    ],
+    "chain": 2,
+    "data_hash": "match",
+    "generator": "ProofID-fixtures/1.0",
+    "ingredients": [],
+    "manifests": 1,
+    "present": true,
+    "signature": "valid",
+    "signer": {
+     "curve": "P-256",
+     "is_ca": false,
+     "issuer": {
+      "C": "KZ",
+      "CN": "ProofID Test Root CA",
+      "O": "ProofID Test"
+     },
+     "key_alg": "EC",
+     "not_after": 2111443200,
+     "not_before": 1793491200,
+     "self_signed": false,
+     "serial": "3e152d6b21c587d3c7174cad6d3f57fd48bc201a",
+     "sig_alg": "ecdsa-with-SHA256",
+     "subject": {
+      "C": "KZ",
+      "CN": "ProofID Test Camera",
+      "O": "ProofID Test Devices"
+     }
+    },
+    "timestamped": false,
+    "title": "c2pa-camera.jpg"
+   },
+   "file": {
+    "format": "JPEG",
+    "kind": "image",
+    "name": "c2pa-camera.jpg",
+    "sha256": "e495d05d9afdc848d2bd5997bf77fd79dd3fdcb7a3ac77aa8f31b5c218ef7ea5",
+    "size": 30140
+   },
+   "meta": {
+    "exif": {},
+    "flags": [
+     {
+      "code": "none",
+      "level": "info",
+      "text": "No camera metadata. Normal for screenshots, messenger downloads and exports; it neither proves nor disproves anything"
+     }
+    ],
+    "format": "JPEG",
+    "jpeg": {
+     "adobe": false,
+     "comments": [],
+     "progressive": false,
+     "quality": 90,
+     "standard_tables": true,
+     "tables": 2
+    },
+    "pixels": [
+     640,
+     427
+    ],
+    "text": {},
+    "thumbnail": null,
+    "xmp": null
+   },
+   "pixels": {
+    "copymove": {
+     "blocks": 1678,
+     "found": false,
+     "votes": 2
+    },
+    "ela": {
+     "box": [
+      448,
+      288,
+      464,
+      304
+     ],
+     "cells": 600,
+     "mean": 1.689,
+     "outliers": 1
+    },
+    "height": 320,
+    "width": 480
+   },
+   "registry": [],
+   "verdict": {
+    "headline": "Signed, and unchanged since it was signed",
+    "reasons": [
+     {
+      "level": "good",
+      "text": "Content Credentials signed by ProofID Test Camera, issued by ProofID Test Root CA"
+     },
+     {
+      "level": "info",
+      "text": "The signer's name comes from their certificate. ProofID does not check it against an official trust list"
+     }
+    ],
+    "stamp": "VERIFIED"
+   }
+  },
+  "c2pa-forged.jpg": {
+   "c2pa": {
+    "actions": [
+     {
+      "action": "created",
+      "agent": "ProofID Test Camera",
+      "source": "digitalCapture",
+      "when": "2026-11-28T09:14:02Z"
+     }
+    ],
+    "ai_generated": false,
+    "alg": "ES256",
+    "assertions": {
+     "bad": 0,
+     "ok": 3
+    },
+    "authors": [
+     "Aigerim Test"
+    ],
+    "chain": 2,
+    "data_hash": "match",
+    "generator": "ProofID-fixtures/9.9",
+    "ingredients": [],
+    "manifests": 1,
+    "present": true,
+    "signature": "invalid",
+    "signer": {
+     "curve": "P-256",
+     "is_ca": false,
+     "issuer": {
+      "C": "KZ",
+      "CN": "ProofID Test Root CA",
+      "O": "ProofID Test"
+     },
+     "key_alg": "EC",
+     "not_after": 2111443200,
+     "not_before": 1793491200,
+     "self_signed": false,
+     "serial": "3e152d6b21c587d3c7174cad6d3f57fd48bc201a",
+     "sig_alg": "ecdsa-with-SHA256",
+     "subject": {
+      "C": "KZ",
+      "CN": "ProofID Test Camera",
+      "O": "ProofID Test Devices"
+     }
+    },
+    "timestamped": false,
+    "title": "c2pa-camera.jpg"
+   },
+   "file": {
+    "format": "JPEG",
+    "kind": "image",
+    "name": "c2pa-forged.jpg",
+    "sha256": "486f5c1e45afa9e3aa64e4bc6c855c45c35d3af03ce52157fcdccfe5de8ddf29",
+    "size": 30140
+   },
+   "meta": {
+    "exif": {},
+    "flags": [
+     {
+      "code": "none",
+      "level": "info",
+      "text": "No camera metadata. Normal for screenshots, messenger downloads and exports; it neither proves nor disproves anything"
+     }
+    ],
+    "format": "JPEG",
+    "jpeg": {
+     "adobe": false,
+     "comments": [],
+     "progressive": false,
+     "quality": 90,
+     "standard_tables": true,
+     "tables": 2
+    },
+    "pixels": [
+     640,
+     427
+    ],
+    "text": {},
+    "thumbnail": null,
+    "xmp": null
+   },
+   "pixels": {
+    "copymove": {
+     "blocks": 1678,
+     "found": false,
+     "votes": 2
+    },
+    "ela": {
+     "box": [
+      448,
+      288,
+      464,
+      304
+     ],
+     "cells": 600,
+     "mean": 1.689,
+     "outliers": 1
+    },
+    "height": 320,
+    "width": 480
+   },
+   "registry": [],
+   "verdict": {
+    "headline": "Changed after it was signed",
+    "reasons": [
+     {
+      "level": "bad",
+      "text": "Content Credentials are present but their signature is broken"
+     }
+    ],
+    "stamp": "ALTERED"
+   }
+  },
+  "c2pa-tampered.jpg": {
+   "c2pa": {
+    "actions": [
+     {
+      "action": "created",
+      "agent": "ProofID Test Camera",
+      "source": "digitalCapture",
+      "when": "2026-11-28T09:14:02Z"
+     }
+    ],
+    "ai_generated": false,
+    "alg": "ES256",
+    "assertions": {
+     "bad": 0,
+     "ok": 3
+    },
+    "authors": [
+     "Aigerim Test"
+    ],
+    "chain": 2,
+    "data_hash": "mismatch",
+    "generator": "ProofID-fixtures/1.0",
+    "ingredients": [],
+    "manifests": 1,
+    "present": true,
+    "signature": "valid",
+    "signer": {
+     "curve": "P-256",
+     "is_ca": false,
+     "issuer": {
+      "C": "KZ",
+      "CN": "ProofID Test Root CA",
+      "O": "ProofID Test"
+     },
+     "key_alg": "EC",
+     "not_after": 2111443200,
+     "not_before": 1793491200,
+     "self_signed": false,
+     "serial": "3e152d6b21c587d3c7174cad6d3f57fd48bc201a",
+     "sig_alg": "ecdsa-with-SHA256",
+     "subject": {
+      "C": "KZ",
+      "CN": "ProofID Test Camera",
+      "O": "ProofID Test Devices"
+     }
+    },
+    "timestamped": false,
+    "title": "c2pa-camera.jpg"
+   },
+   "file": {
+    "format": "JPEG",
+    "kind": "image",
+    "name": "c2pa-tampered.jpg",
+    "sha256": "0e48397fb044a85be025a0ea27825f0464901e3edd404ce392b1ac9d609aaf67",
+    "size": 30140
+   },
+   "meta": {
+    "exif": {},
+    "flags": [
+     {
+      "code": "none",
+      "level": "info",
+      "text": "No camera metadata. Normal for screenshots, messenger downloads and exports; it neither proves nor disproves anything"
+     }
+    ],
+    "format": "JPEG",
+    "jpeg": {
+     "adobe": false,
+     "comments": [],
+     "progressive": false,
+     "quality": 90,
+     "standard_tables": true,
+     "tables": 2
+    },
+    "pixels": [
+     640,
+     427
+    ],
+    "text": {},
+    "thumbnail": null,
+    "xmp": null
+   },
+   "pixels": {
+    "copymove": {
+     "blocks": 2299,
+     "found": false,
+     "votes": 2
+    },
+    "ela": {
+     "box": [
+      288,
+      0,
+      432,
+      304
+     ],
+     "cells": 600,
+     "mean": 1.76,
+     "outliers": 3
+    },
+    "height": 320,
+    "width": 480
+   },
+   "registry": [],
+   "verdict": {
+    "headline": "Changed after it was signed",
+    "reasons": [
+     {
+      "level": "bad",
+      "text": "The image was changed after its Content Credentials were signed"
+     }
+    ],
+    "stamp": "ALTERED"
+   }
+  },
+  "c2pa.png": {
+   "c2pa": {
+    "actions": [
+     {
+      "action": "created",
+      "agent": "ProofID Test Camera",
+      "source": "digitalCapture",
+      "when": "2026-11-28T09:14:02Z"
+     }
+    ],
+    "ai_generated": false,
+    "alg": "ES256",
+    "assertions": {
+     "bad": 0,
+     "ok": 3
+    },
+    "authors": [
+     "Aigerim Test"
+    ],
+    "chain": 2,
+    "data_hash": "match",
+    "generator": "ProofID-fixtures/1.0",
+    "ingredients": [],
+    "manifests": 1,
+    "present": true,
+    "signature": "valid",
+    "signer": {
+     "curve": "P-256",
+     "is_ca": false,
+     "issuer": {
+      "C": "KZ",
+      "CN": "ProofID Test Root CA",
+      "O": "ProofID Test"
+     },
+     "key_alg": "EC",
+     "not_after": 2111443200,
+     "not_before": 1793491200,
+     "self_signed": false,
+     "serial": "3e152d6b21c587d3c7174cad6d3f57fd48bc201a",
+     "sig_alg": "ecdsa-with-SHA256",
+     "subject": {
+      "C": "KZ",
+      "CN": "ProofID Test Camera",
+      "O": "ProofID Test Devices"
+     }
+    },
+    "timestamped": false,
+    "title": "c2pa.png"
+   },
+   "file": {
+    "format": "PNG",
+    "kind": "image",
+    "name": "c2pa.png",
+    "sha256": "b0d099535a0b0f9b61d23c997eb744fd2e801f8b886b5083224c6a43e599089c",
+    "size": 248620
+   },
+   "meta": {
+    "exif": {},
+    "flags": [
+     {
+      "code": "none",
+      "level": "info",
+      "text": "No camera metadata. Normal for screenshots, messenger downloads and exports; it neither proves nor disproves anything"
+     }
+    ],
+    "format": "PNG",
+    "jpeg": null,
+    "pixels": [
+     640,
+     427
+    ],
+    "text": {},
+    "thumbnail": null,
+    "xmp": null
+   },
+   "registry": [],
+   "verdict": {
+    "headline": "Signed, and unchanged since it was signed",
+    "reasons": [
+     {
+      "level": "good",
+      "text": "Content Credentials signed by ProofID Test Camera, issued by ProofID Test Root CA"
+     },
+     {
+      "level": "info",
+      "text": "The signer's name comes from their certificate. ProofID does not check it against an official trust list"
+     }
+    ],
+    "stamp": "VERIFIED"
+   }
+  },
+  "copymove.jpg": {
+   "c2pa": {
+    "present": false
+   },
+   "file": {
+    "format": "JPEG",
+    "kind": "image",
+    "name": "copymove.jpg",
+    "sha256": "20c647403687c07184dcbddf2a51b2dd3ad4eb2d2579c204a660a2e27bcd754b",
+    "size": 74640
+   },
+   "meta": {
+    "exif": {},
+    "flags": [
+     {
+      "code": "none",
+      "level": "info",
+      "text": "No camera metadata. Normal for screenshots, messenger downloads and exports; it neither proves nor disproves anything"
+     }
+    ],
+    "format": "JPEG",
+    "jpeg": {
+     "adobe": false,
+     "comments": [],
+     "progressive": false,
+     "quality": 92,
+     "standard_tables": true,
+     "tables": 2
+    },
+    "pixels": [
+     640,
+     427
+    ],
+    "text": {},
+    "thumbnail": null,
+    "xmp": null
+   },
+   "pixels": {
+    "copymove": {
+     "blocks": 130671,
+     "dst": [
+      316,
+      30,
+      388,
+      90
+     ],
+     "found": true,
+     "shift": [
+      255,
+      -165
+     ],
+     "src": [
+      61,
+      195,
+      133,
+      255
+     ],
+     "votes": 411
+    },
+    "ela": {
+     "box": [
+      272,
+      80,
+      480,
+      320
+     ],
+     "cells": 600,
+     "mean": 2.364,
+     "outliers": 5
+    },
+    "height": 320,
+    "width": 480
+   },
+   "registry": [],
+   "verdict": {
+    "headline": "No valid signature, and signs of editing",
+    "reasons": [
+     {
+      "level": "warn",
+      "text": "Cloned area: the patch at 61,195 appears again at 316,30 (on the 480px-wide preview)"
+     },
+     {
+      "level": "info",
+      "text": "No camera metadata. Normal for screenshots, messenger downloads and exports; it neither proves nor disproves anything"
+     }
+    ],
+    "stamp": "SUSPICIOUS"
+   }
+  },
+  "exif-camera.jpg": {
+   "c2pa": {
+    "present": false
+   },
+   "file": {
+    "format": "JPEG",
+    "kind": "image",
+    "name": "exif-camera.jpg",
+    "sha256": "f4959cb7aca9cdd15717f63b52ab5b60f173e4638d882f35b34400a7b70c9ecf",
+    "size": 32751
+   },
+   "meta": {
+    "exif": {
+     "height": 427,
+     "make": "Canon",
+     "model": "Canon EOS R6",
+     "modified": "2026:11:20 10:02:11",
+     "serial": "032021001234",
+     "taken": "2026:11:20 10:02:11",
+     "thumbnail": true,
+     "width": 640
+    },
+    "flags": [],
+    "format": "JPEG",
+    "jpeg": {
+     "adobe": false,
+     "comments": [],
+     "progressive": false,
+     "quality": 69,
+     "standard_tables": false,
+     "tables": 2
+    },
+    "pixels": [
+     640,
+     427
+    ],
+    "text": {},
+    "thumbnail": [
+     160,
+     107
+    ],
+    "xmp": null
+   },
+   "pixels": {
+    "copymove": {
+     "blocks": 103127,
+     "found": false,
+     "votes": 1
+    },
+    "ela": {
+     "box": [
+      16,
+      288,
+      256,
+      320
+     ],
+     "cells": 600,
+     "mean": 2.061,
+     "outliers": 5
+    },
+    "height": 320,
+    "width": 480
+   },
+   "registry": [],
+   "verdict": {
+    "headline": "Nothing here can vouch for this file",
+    "reasons": [
+     {
+      "level": "info",
+      "text": "Camera metadata: Canon EOS R6, taken 2026:11:20 10:02:11"
+     }
+    ],
+    "stamp": "UNSIGNED"
+   }
+  },
+  "exif-edited.jpg": {
+   "c2pa": {
+    "present": false
+   },
+   "file": {
+    "format": "JPEG",
+    "kind": "image",
+    "name": "exif-edited.jpg",
+    "sha256": "3938934a29fa9cd1eb231586427c40928b9dcb2f000cb8d02fb59235943bc4d4",
+    "size": 49419
+   },
+   "meta": {
+    "exif": {
+     "height": 427,
+     "make": "Canon",
+     "model": "Canon EOS R6",
+     "modified": "2026:11:21 22:40:57",
+     "serial": "032021001234",
+     "software": "Adobe Photoshop 25.0 (Windows)",
+     "taken": "2026:11:20 10:02:11",
+     "thumbnail": true,
+     "width": 640
+    },
+    "flags": [
+     {
+      "code": "edited",
+      "level": "medium",
+      "text": "Edited in Adobe Photoshop 25.0 (Windows)"
+     },
+     {
+      "code": "composite",
+      "level": "medium",
+      "text": "Built from other images: the file lists 2 source document(s)"
+     },
+     {
+      "code": "resaved",
+      "level": "low",
+      "text": "Saved again at 2026:11:21 22:40:57, after it was taken at 2026:11:20 10:02:11"
+     },
+     {
+      "code": "resized",
+      "level": "low",
+      "text": "Camera recorded 640x427, the file is 500x427"
+     },
+     {
+      "code": "thumbnail",
+      "level": "high",
+      "text": "The embedded thumbnail has a different shape from the image: it was cropped after capture, and the thumbnail may still show the original"
+     }
+    ],
+    "format": "JPEG",
+    "jpeg": {
+     "adobe": false,
+     "comments": [],
+     "progressive": false,
+     "quality": 88,
+     "standard_tables": true,
+     "tables": 2
+    },
+    "pixels": [
+     500,
+     427
+    ],
+    "text": {},
+    "thumbnail": [
+     160,
+     107
+    ],
+    "xmp": {
+     "ancestors": 2,
+     "create_date": "2026-11-20T10:02:11+05:00",
+     "creator_tool": "Adobe Photoshop 25.0 (Windows)",
+     "history": [
+      "Adobe Photoshop 25.0 (Windows)",
+      "Adobe Photoshop Lightroom Classic 13.0"
+     ],
+     "modify_date": "2026-11-21T22:40:57+05:00",
+     "source_type": null
+    }
+   },
+   "pixels": {
+    "copymove": {
+     "blocks": 173303,
+     "found": false,
+     "votes": 1
+    },
+    "ela": {
+     "box": [
+      32,
+      304,
+      464,
+      400
+     ],
+     "cells": 750,
+     "mean": 1.95,
+     "outliers": 7
+    },
+    "height": 410,
+    "width": 480
+   },
+   "registry": [],
+   "verdict": {
+    "headline": "No valid signature, and signs of editing",
+    "reasons": [
+     {
+      "level": "warn",
+      "text": "Edited in Adobe Photoshop 25.0 (Windows)"
+     },
+     {
+      "level": "warn",
+      "text": "Built from other images: the file lists 2 source document(s)"
+     },
+     {
+      "level": "warn",
+      "text": "The embedded thumbnail has a different shape from the image: it was cropped after capture, and the thumbnail may still show the original"
+     },
+     {
+      "level": "info",
+      "text": "Camera metadata: Canon EOS R6, taken 2026:11:20 10:02:11"
+     },
+     {
+      "level": "info",
+      "text": "Saved again at 2026:11:21 22:40:57, after it was taken at 2026:11:20 10:02:11"
+     },
+     {
+      "level": "info",
+      "text": "Camera recorded 640x427, the file is 500x427"
+     }
+    ],
+    "stamp": "SUSPICIOUS"
+   }
+  },
+  "plain.jpg": {
+   "c2pa": {
+    "present": false
+   },
+   "file": {
+    "format": "JPEG",
+    "kind": "image",
+    "name": "plain.jpg",
+    "sha256": "2989bb99c8eb781fe7aa0702f0cdf699c0f7477bdee0ece9c92b7bf46f6e54f5",
+    "size": 27907
+   },
+   "meta": {
+    "exif": {},
+    "flags": [
+     {
+      "code": "none",
+      "level": "info",
+      "text": "No camera metadata. Normal for screenshots, messenger downloads and exports; it neither proves nor disproves anything"
+     }
+    ],
+    "format": "JPEG",
+    "jpeg": {
+     "adobe": false,
+     "comments": [],
+     "progressive": false,
+     "quality": 90,
+     "standard_tables": true,
+     "tables": 2
+    },
+    "pixels": [
+     640,
+     427
+    ],
+    "text": {},
+    "thumbnail": null,
+    "xmp": null
+   },
+   "pixels": {
+    "copymove": {
+     "blocks": 1678,
+     "found": false,
+     "votes": 2
+    },
+    "ela": {
+     "box": [
+      448,
+      288,
+      464,
+      304
+     ],
+     "cells": 600,
+     "mean": 1.689,
+     "outliers": 1
+    },
+    "height": 320,
+    "width": 480
+   },
+   "proof": {
+    "file": "match",
+    "key_id": "56475aa75463474c",
+    "name": "plain.jpg",
+    "note": "parity — заметка",
+    "signature": "valid",
+    "signed_at": "2026-12-07T10:00:00Z",
+    "signer": "Parity Тест"
+   },
+   "registry": [
+    {
+     "file": "match",
+     "key_id": "56475aa75463474c",
+     "known": true,
+     "name": "plain.jpg",
+     "note": "parity — заметка",
+     "signature": "valid",
+     "signed_at": "2026-12-07T10:00:00Z",
+     "signer": "Parity Тест",
+     "url": "https://example.org/me"
+    }
+   ],
+   "verdict": {
+    "headline": "Signed, and unchanged since it was signed",
+    "reasons": [
+     {
+      "level": "good",
+      "text": "Matches the .proof signed by Parity Тест (key 56475aa75463474c) on 2026-12-07"
+     },
+     {
+      "level": "good",
+      "text": "Listed in the public registry: signed by Parity Тест on 2026-12-07"
+     },
+     {
+      "level": "info",
+      "text": "No camera metadata. Normal for screenshots, messenger downloads and exports; it neither proves nor disproves anything"
+     }
+    ],
+    "stamp": "VERIFIED"
+   }
+  },
+  "plain.png": {
+   "c2pa": {
+    "present": false
+   },
+   "file": {
+    "format": "PNG",
+    "kind": "image",
+    "name": "plain.png",
+    "sha256": "c5e4b9a526010231eadcede3ca00a3520cd74d6646165ec818a13d695be3e2a7",
+    "size": 246394
+   },
+   "meta": {
+    "exif": {},
+    "flags": [
+     {
+      "code": "none",
+      "level": "info",
+      "text": "No camera metadata. Normal for screenshots, messenger downloads and exports; it neither proves nor disproves anything"
+     }
+    ],
+    "format": "PNG",
+    "jpeg": null,
+    "pixels": [
+     640,
+     427
+    ],
+    "text": {},
+    "thumbnail": null,
+    "xmp": null
+   },
+   "registry": [
+    {
+     "file": "match",
+     "key_id": "56475aa75463474c",
+     "known": true,
+     "name": "plain.png",
+     "note": "",
+     "signature": "invalid",
+     "signed_at": "2026-12-07T10:00:00Z",
+     "signer": "Someone Else",
+     "url": "https://example.org/me"
+    }
+   ],
+   "verdict": {
+    "headline": "No valid signature, and signs of editing",
+    "reasons": [
+     {
+      "level": "warn",
+      "text": "A registry entry for this file has a broken signature (claims to be Someone Else)"
+     },
+     {
+      "level": "info",
+      "text": "No camera metadata. Normal for screenshots, messenger downloads and exports; it neither proves nor disproves anything"
+     }
+    ],
+    "stamp": "SUSPICIOUS"
+   }
+  },
+  "signed-ec.pdf": {
+   "file": {
+    "format": "PDF",
+    "kind": "pdf",
+    "name": "signed-ec.pdf",
+    "sha256": "cb97d376b4a90938a22504df9a3370b71ff3773ec08ef28100df5d2ec5af69bc",
+    "size": 17352
+   },
+   "pdf": [
+    {
+     "added_after": 0,
+     "byte_range": [
+      0,
+      623,
+      17009,
+      343
+     ],
+     "cert_valid_at_signing": true,
+     "chain": [
+      {
+       "curve": "P-256",
+       "is_ca": false,
+       "issuer": {
+        "C": "KZ",
+        "CN": "ProofID Test Root CA",
+        "O": "ProofID Test"
+       },
+       "key_alg": "EC",
+       "not_after": 2111443200,
+       "not_before": 1793491200,
+       "self_signed": false,
+       "serial": "3e152d6b21c587d3c7174cad6d3f57fd48bc201a",
+       "sig_alg": "ecdsa-with-SHA256",
+       "subject": {
+        "C": "KZ",
+        "CN": "ProofID Test Camera",
+        "O": "ProofID Test Devices"
+       }
+      },
+      {
+       "curve": "P-256",
+       "is_ca": true,
+       "issuer": {
+        "C": "KZ",
+        "CN": "ProofID Test Root CA",
+        "O": "ProofID Test"
+       },
+       "key_alg": "EC",
+       "not_after": 2426803200,
+       "not_before": 1793491200,
+       "self_signed": true,
+       "serial": "0b8eebfc99fac1fcabf967ef88007bcc6dd0c1e1",
+       "sig_alg": "ecdsa-with-SHA256",
+       "subject": {
+        "C": "KZ",
+        "CN": "ProofID Test Root CA",
+        "O": "ProofID Test"
+       }
+      }
+     ],
+     "chain_complete": true,
+     "chain_links": [
+      "valid",
+      "valid"
+     ],
+     "covers_whole_file": true,
+     "date": "2026-12-01 12:00:00 +05:00",
+     "digest_alg": "sha256",
+     "integrity": "intact",
+     "location": "Almaty",
+     "name": "ProofID Test Camera",
+     "reason": "Diploma issued",
+     "sig_alg": "ecdsa-with-SHA256",
+     "signature": "valid",
+     "signing_time": 1796592243,
+     "subfilter": "adbe.pkcs7.detached"
+    }
+   ],
+   "registry": [],
+   "verdict": {
+    "headline": "Signed, and unchanged since it was signed",
+    "reasons": [
+     {
+      "level": "good",
+      "text": "The signature by ProofID Test Camera is valid, signed 2026-12-06"
+     },
+     {
+      "level": "info",
+      "text": "The signer's name comes from their certificate. ProofID does not check it against an official trust list"
+     }
+    ],
+    "stamp": "VERIFIED"
+   }
+  },
+  "signed-modified.pdf": {
+   "file": {
+    "format": "PDF",
+    "kind": "pdf",
+    "name": "signed-modified.pdf",
+    "sha256": "207612aab52d9cf11e0f4352925fbf935870bacebc00889e06573bd1013121f8",
+    "size": 17465
+   },
+   "pdf": [
+    {
+     "added_after": 107,
+     "byte_range": [
+      0,
+      629,
+      17015,
+      343
+     ],
+     "cert_valid_at_signing": true,
+     "chain": [
+      {
+       "curve": null,
+       "is_ca": false,
+       "issuer": {
+        "C": "KZ",
+        "CN": "ProofID Test Root CA",
+        "O": "ProofID Test"
+       },
+       "key_alg": "RSA",
+       "not_after": 2111443200,
+       "not_before": 1793491200,
+       "self_signed": false,
+       "serial": "2faf98bdd344c1bf4af3b256479dd5c139cc1bd8",
+       "sig_alg": "ecdsa-with-SHA256",
+       "subject": {
+        "C": "KZ",
+        "CN": "Test University Registrar",
+        "O": "Test University"
+       }
+      },
+      {
+       "curve": "P-256",
+       "is_ca": true,
+       "issuer": {
+        "C": "KZ",
+        "CN": "ProofID Test Root CA",
+        "O": "ProofID Test"
+       },
+       "key_alg": "EC",
+       "not_after": 2426803200,
+       "not_before": 1793491200,
+       "self_signed": true,
+       "serial": "0b8eebfc99fac1fcabf967ef88007bcc6dd0c1e1",
+       "sig_alg": "ecdsa-with-SHA256",
+       "subject": {
+        "C": "KZ",
+        "CN": "ProofID Test Root CA",
+        "O": "ProofID Test"
+       }
+      }
+     ],
+     "chain_complete": true,
+     "chain_links": [
+      "valid",
+      "valid"
+     ],
+     "covers_whole_file": false,
+     "date": "2026-12-01 12:00:00 +05:00",
+     "digest_alg": "sha256",
+     "integrity": "intact",
+     "location": "Almaty",
+     "name": "Test University Registrar",
+     "reason": "Diploma issued",
+     "sig_alg": "RSA",
+     "signature": "valid",
+     "signing_time": 1796592243,
+     "subfilter": "adbe.pkcs7.detached"
+    }
+   ],
+   "registry": [],
+   "verdict": {
+    "headline": "Signed, but with warnings",
+    "reasons": [
+     {
+      "level": "warn",
+      "text": "107 bytes were added after this signature: a later signature or form fill, or a change. Open it in a PDF reader to see the revisions"
+     },
+     {
+      "level": "good",
+      "text": "The signature by Test University Registrar is valid, signed 2026-12-06"
+     },
+     {
+      "level": "info",
+      "text": "The signer's name comes from their certificate. ProofID does not check it against an official trust list"
+     }
+    ],
+    "stamp": "SUSPICIOUS"
+   }
+  },
+  "signed-tampered.pdf": {
+   "file": {
+    "format": "PDF",
+    "kind": "pdf",
+    "name": "signed-tampered.pdf",
+    "sha256": "2fab753d26402cda38523351abf1cc129f90a6ab2a5e5128c7aaf531cbe2d646",
+    "size": 17358
+   },
+   "pdf": [
+    {
+     "added_after": 0,
+     "byte_range": [
+      0,
+      629,
+      17015,
+      343
+     ],
+     "cert_valid_at_signing": true,
+     "chain": [
+      {
+       "curve": null,
+       "is_ca": false,
+       "issuer": {
+        "C": "KZ",
+        "CN": "ProofID Test Root CA",
+        "O": "ProofID Test"
+       },
+       "key_alg": "RSA",
+       "not_after": 2111443200,
+       "not_before": 1793491200,
+       "self_signed": false,
+       "serial": "2faf98bdd344c1bf4af3b256479dd5c139cc1bd8",
+       "sig_alg": "ecdsa-with-SHA256",
+       "subject": {
+        "C": "KZ",
+        "CN": "Test University Registrar",
+        "O": "Test University"
+       }
+      },
+      {
+       "curve": "P-256",
+       "is_ca": true,
+       "issuer": {
+        "C": "KZ",
+        "CN": "ProofID Test Root CA",
+        "O": "ProofID Test"
+       },
+       "key_alg": "EC",
+       "not_after": 2426803200,
+       "not_before": 1793491200,
+       "self_signed": true,
+       "serial": "0b8eebfc99fac1fcabf967ef88007bcc6dd0c1e1",
+       "sig_alg": "ecdsa-with-SHA256",
+       "subject": {
+        "C": "KZ",
+        "CN": "ProofID Test Root CA",
+        "O": "ProofID Test"
+       }
+      }
+     ],
+     "chain_complete": true,
+     "chain_links": [
+      "valid",
+      "valid"
+     ],
+     "covers_whole_file": true,
+     "date": "2026-12-01 12:00:00 +05:00",
+     "digest_alg": "sha256",
+     "integrity": "modified",
+     "location": "Almaty",
+     "name": "Test University Registrar",
+     "reason": "Diploma issued",
+     "sig_alg": "RSA",
+     "signature": "valid",
+     "signing_time": 1796592243,
+     "subfilter": "adbe.pkcs7.detached"
+    }
+   ],
+   "registry": [],
+   "verdict": {
+    "headline": "Changed after it was signed",
+    "reasons": [
+     {
+      "level": "bad",
+      "text": "The signature by Test University Registrar: the signed content was changed afterwards"
+     }
+    ],
+    "stamp": "ALTERED"
+   }
+  },
+  "signed.pdf": {
+   "file": {
+    "format": "PDF",
+    "kind": "pdf",
+    "name": "signed.pdf",
+    "sha256": "d68312b4f7fc4e4dca7284b426a3366f49c5f69223afc837d2c6d59d95371324",
+    "size": 17358
+   },
+   "pdf": [
+    {
+     "added_after": 0,
+     "byte_range": [
+      0,
+      629,
+      17015,
+      343
+     ],
+     "cert_valid_at_signing": true,
+     "chain": [
+      {
+       "curve": null,
+       "is_ca": false,
+       "issuer": {
+        "C": "KZ",
+        "CN": "ProofID Test Root CA",
+        "O": "ProofID Test"
+       },
+       "key_alg": "RSA",
+       "not_after": 2111443200,
+       "not_before": 1793491200,
+       "self_signed": false,
+       "serial": "2faf98bdd344c1bf4af3b256479dd5c139cc1bd8",
+       "sig_alg": "ecdsa-with-SHA256",
+       "subject": {
+        "C": "KZ",
+        "CN": "Test University Registrar",
+        "O": "Test University"
+       }
+      },
+      {
+       "curve": "P-256",
+       "is_ca": true,
+       "issuer": {
+        "C": "KZ",
+        "CN": "ProofID Test Root CA",
+        "O": "ProofID Test"
+       },
+       "key_alg": "EC",
+       "not_after": 2426803200,
+       "not_before": 1793491200,
+       "self_signed": true,
+       "serial": "0b8eebfc99fac1fcabf967ef88007bcc6dd0c1e1",
+       "sig_alg": "ecdsa-with-SHA256",
+       "subject": {
+        "C": "KZ",
+        "CN": "ProofID Test Root CA",
+        "O": "ProofID Test"
+       }
+      }
+     ],
+     "chain_complete": true,
+     "chain_links": [
+      "valid",
+      "valid"
+     ],
+     "covers_whole_file": true,
+     "date": "2026-12-01 12:00:00 +05:00",
+     "digest_alg": "sha256",
+     "integrity": "intact",
+     "location": "Almaty",
+     "name": "Test University Registrar",
+     "reason": "Diploma issued",
+     "sig_alg": "RSA",
+     "signature": "valid",
+     "signing_time": 1796592243,
+     "subfilter": "adbe.pkcs7.detached"
+    }
+   ],
+   "registry": [],
+   "verdict": {
+    "headline": "Signed, and unchanged since it was signed",
+    "reasons": [
+     {
+      "level": "good",
+      "text": "The signature by Test University Registrar is valid, signed 2026-12-06"
+     },
+     {
+      "level": "info",
+      "text": "The signer's name comes from their certificate. ProofID does not check it against an official trust list"
+     }
+    ],
+    "stamp": "VERIFIED"
+   }
+  },
+  "spliced.jpg": {
+   "c2pa": {
+    "present": false
+   },
+   "file": {
+    "format": "JPEG",
+    "kind": "image",
+    "name": "spliced.jpg",
+    "sha256": "6a506bfc15b14f6146ae76ea747cddbf1a2a587ee93e0cb118e92a82fb338288",
+    "size": 98899
+   },
+   "meta": {
+    "exif": {},
+    "flags": [
+     {
+      "code": "none",
+      "level": "info",
+      "text": "No camera metadata. Normal for screenshots, messenger downloads and exports; it neither proves nor disproves anything"
+     }
+    ],
+    "format": "JPEG",
+    "jpeg": {
+     "adobe": false,
+     "comments": [],
+     "progressive": false,
+     "quality": 95,
+     "standard_tables": true,
+     "tables": 2
+    },
+    "pixels": [
+     640,
+     427
+    ],
+    "text": {},
+    "thumbnail": null,
+    "xmp": null
+   },
+   "pixels": {
+    "copymove": {
+     "blocks": 130512,
+     "found": false,
+     "votes": 1
+    },
+    "ela": {
+     "box": [
+      272,
+      128,
+      288,
+      144
+     ],
+     "cells": 600,
+     "mean": 2.309,
+     "outliers": 1
+    },
+    "height": 320,
+    "width": 480
+   },
+   "registry": [],
+   "verdict": {
+    "headline": "Nothing here can vouch for this file",
+    "reasons": [
+     {
+      "level": "info",
+      "text": "No camera metadata. Normal for screenshots, messenger downloads and exports; it neither proves nor disproves anything"
+     }
+    ],
+    "stamp": "UNSIGNED"
+   }
+  },
+  "texture.jpg": {
+   "c2pa": {
+    "present": false
+   },
+   "file": {
+    "format": "JPEG",
+    "kind": "image",
+    "name": "texture.jpg",
+    "sha256": "307aac8399cc6307e35be25f614e8af5c7992b80e3790ce9ea81bd25b5b7be9b",
+    "size": 73931
+   },
+   "meta": {
+    "exif": {},
+    "flags": [
+     {
+      "code": "none",
+      "level": "info",
+      "text": "No camera metadata. Normal for screenshots, messenger downloads and exports; it neither proves nor disproves anything"
+     }
+    ],
+    "format": "JPEG",
+    "jpeg": {
+     "adobe": false,
+     "comments": [],
+     "progressive": false,
+     "quality": 92,
+     "standard_tables": true,
+     "tables": 2
+    },
+    "pixels": [
+     640,
+     427
+    ],
+    "text": {},
+    "thumbnail": null,
+    "xmp": null
+   },
+   "pixels": {
+    "copymove": {
+     "blocks": 132466,
+     "found": false,
+     "votes": 1
+    },
+    "ela": {
+     "box": [
+      64,
+      128,
+      480,
+      320
+     ],
+     "cells": 600,
+     "mean": 2.268,
+     "outliers": 7
+    },
+    "height": 320,
+    "width": 480
+   },
+   "proof": {
+    "file": "mismatch",
+    "key_id": "56475aa75463474c",
+    "name": "plain.jpg",
+    "note": "parity — заметка",
+    "signature": "valid",
+    "signed_at": "2026-12-07T10:00:00Z",
+    "signer": "Parity Тест"
+   },
+   "registry": [],
+   "verdict": {
+    "headline": "Changed after it was signed",
+    "reasons": [
+     {
+      "level": "bad",
+      "text": "This is not the file Parity Тест signed: its fingerprint is different"
+     },
+     {
+      "level": "info",
+      "text": "No camera metadata. Normal for screenshots, messenger downloads and exports; it neither proves nor disproves anything"
+     }
+    ],
+    "stamp": "ALTERED"
+   }
+  }
+ },
+ "copymove_copymove.jpg": {
+  "blocks": 130671,
+  "dst": [
+   316,
+   30,
+   388,
+   90
+  ],
+  "found": true,
+  "shift": [
+   255,
+   -165
+  ],
+  "src": [
+   61,
+   195,
+   133,
+   255
+  ],
+  "votes": 411
+ },
+ "copymove_texture.jpg": {
+  "blocks": 132466,
+  "found": false,
+  "votes": 1
+ },
+ "ela_synthetic": {
+  "box": [
+   64,
+   48,
+   96,
+   64
+  ],
+  "cells": 70,
+  "mean": 8.285,
+  "outliers": 2
+ },
+ "jpeg": {
+  "ai-sd.png": null,
+  "c2pa-ai.jpg": {
+   "adobe": false,
+   "comments": [],
+   "progressive": false,
+   "quality": 88,
+   "standard_tables": true,
+   "tables": 2
+  },
+  "c2pa-camera.jpg": {
+   "adobe": false,
+   "comments": [],
+   "progressive": false,
+   "quality": 90,
+   "standard_tables": true,
+   "tables": 2
+  },
+  "c2pa-forged.jpg": {
+   "adobe": false,
+   "comments": [],
+   "progressive": false,
+   "quality": 90,
+   "standard_tables": true,
+   "tables": 2
+  },
+  "c2pa-tampered.jpg": {
+   "adobe": false,
+   "comments": [],
+   "progressive": false,
+   "quality": 90,
+   "standard_tables": true,
+   "tables": 2
+  },
+  "c2pa.png": null,
+  "copymove.jpg": {
+   "adobe": false,
+   "comments": [],
+   "progressive": false,
+   "quality": 92,
+   "standard_tables": true,
+   "tables": 2
+  },
+  "exif-camera.jpg": {
+   "adobe": false,
+   "comments": [],
+   "progressive": false,
+   "quality": 69,
+   "standard_tables": false,
+   "tables": 2
+  },
+  "exif-edited.jpg": {
+   "adobe": false,
+   "comments": [],
+   "progressive": false,
+   "quality": 88,
+   "standard_tables": true,
+   "tables": 2
+  },
+  "plain.jpg": {
+   "adobe": false,
+   "comments": [],
+   "progressive": false,
+   "quality": 90,
+   "standard_tables": true,
+   "tables": 2
+  },
+  "plain.png": null,
+  "spliced.jpg": {
+   "adobe": false,
+   "comments": [],
+   "progressive": false,
+   "quality": 95,
+   "standard_tables": true,
+   "tables": 2
+  },
+  "texture.jpg": {
+   "adobe": false,
+   "comments": [],
+   "progressive": false,
+   "quality": 92,
+   "standard_tables": true,
+   "tables": 2
+  }
+ },
+ "key": {
+  "name": "Parity Тест",
+  "private": "AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8",
+  "proofid-key": 1,
+  "public": "A6EHv_POEL4dcN0Y50vAmWfk1jCbpQ1fHdyGZBJVMbg"
+ },
+ "locked": {
+  "ct": "6DdG9MTI3CKMwr8ouJpmcLo09W8feiaskwBQRjje7wPUov_NfJJmObw_02sHZ0Sz",
+  "iv": "renWpHnkoJGYBXr6",
+  "kdf": {
+   "alg": "pbkdf2-sha256",
+   "iter": 1000,
+   "salt": "3Am_n0S46ACtOGzsqIU_ow"
+  },
+  "name": "Parity Тест",
+  "proofid-key": 1,
+  "public": "A6EHv_POEL4dcN0Y50vAmWfk1jCbpQ1fHdyGZBJVMbg"
+ },
+ "meta": {
+  "ai-sd.png": {
+   "exif": {},
+   "flags": [
+    {
+     "code": "ai",
+     "level": "high",
+     "text": "AI generator traces: parameters text chunk"
+    }
+   ],
+   "format": "PNG",
+   "jpeg": null,
+   "pixels": [
+    640,
+    427
+   ],
+   "text": {
+    "parameters": "a cozy cabin in the mountains, golden hour\nSteps: 30, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 1234567, Model: sdxl_base_1.0"
+   },
+   "thumbnail": null,
+   "xmp": null
+  },
+  "c2pa-ai.jpg": {
+   "exif": {},
+   "flags": [
+    {
+     "code": "none",
+     "level": "info",
+     "text": "No camera metadata. Normal for screenshots, messenger downloads and exports; it neither proves nor disproves anything"
+    }
+   ],
+   "format": "JPEG",
+   "jpeg": {
+    "adobe": false,
+    "comments": [],
+    "progressive": false,
+    "quality": 88,
+    "standard_tables": true,
+    "tables": 2
+   },
+   "pixels": [
+    640,
+    427
+   ],
+   "text": {},
+   "thumbnail": null,
+   "xmp": null
+  },
+  "c2pa-camera.jpg": {
+   "exif": {},
+   "flags": [
+    {
+     "code": "none",
+     "level": "info",
+     "text": "No camera metadata. Normal for screenshots, messenger downloads and exports; it neither proves nor disproves anything"
+    }
+   ],
+   "format": "JPEG",
+   "jpeg": {
+    "adobe": false,
+    "comments": [],
+    "progressive": false,
+    "quality": 90,
+    "standard_tables": true,
+    "tables": 2
+   },
+   "pixels": [
+    640,
+    427
+   ],
+   "text": {},
+   "thumbnail": null,
+   "xmp": null
+  },
+  "c2pa-forged.jpg": {
+   "exif": {},
+   "flags": [
+    {
+     "code": "none",
+     "level": "info",
+     "text": "No camera metadata. Normal for screenshots, messenger downloads and exports; it neither proves nor disproves anything"
+    }
+   ],
+   "format": "JPEG",
+   "jpeg": {
+    "adobe": false,
+    "comments": [],
+    "progressive": false,
+    "quality": 90,
+    "standard_tables": true,
+    "tables": 2
+   },
+   "pixels": [
+    640,
+    427
+   ],
+   "text": {},
+   "thumbnail": null,
+   "xmp": null
+  },
+  "c2pa-tampered.jpg": {
+   "exif": {},
+   "flags": [
+    {
+     "code": "none",
+     "level": "info",
+     "text": "No camera metadata. Normal for screenshots, messenger downloads and exports; it neither proves nor disproves anything"
+    }
+   ],
+   "format": "JPEG",
+   "jpeg": {
+    "adobe": false,
+    "comments": [],
+    "progressive": false,
+    "quality": 90,
+    "standard_tables": true,
+    "tables": 2
+   },
+   "pixels": [
+    640,
+    427
+   ],
+   "text": {},
+   "thumbnail": null,
+   "xmp": null
+  },
+  "c2pa.png": {
+   "exif": {},
+   "flags": [
+    {
+     "code": "none",
+     "level": "info",
+     "text": "No camera metadata. Normal for screenshots, messenger downloads and exports; it neither proves nor disproves anything"
+    }
+   ],
+   "format": "PNG",
+   "jpeg": null,
+   "pixels": [
+    640,
+    427
+   ],
+   "text": {},
+   "thumbnail": null,
+   "xmp": null
+  },
+  "copymove.jpg": {
+   "exif": {},
+   "flags": [
+    {
+     "code": "none",
+     "level": "info",
+     "text": "No camera metadata. Normal for screenshots, messenger downloads and exports; it neither proves nor disproves anything"
+    }
+   ],
+   "format": "JPEG",
+   "jpeg": {
+    "adobe": false,
+    "comments": [],
+    "progressive": false,
+    "quality": 92,
+    "standard_tables": true,
+    "tables": 2
+   },
+   "pixels": [
+    640,
+    427
+   ],
+   "text": {},
+   "thumbnail": null,
+   "xmp": null
+  },
+  "exif-camera.jpg": {
+   "exif": {
+    "height": 427,
+    "make": "Canon",
+    "model": "Canon EOS R6",
+    "modified": "2026:11:20 10:02:11",
+    "serial": "032021001234",
+    "taken": "2026:11:20 10:02:11",
+    "thumbnail": true,
+    "width": 640
+   },
+   "flags": [],
+   "format": "JPEG",
+   "jpeg": {
+    "adobe": false,
+    "comments": [],
+    "progressive": false,
+    "quality": 69,
+    "standard_tables": false,
+    "tables": 2
+   },
+   "pixels": [
+    640,
+    427
+   ],
+   "text": {},
+   "thumbnail": [
+    160,
+    107
+   ],
+   "xmp": null
+  },
+  "exif-edited.jpg": {
+   "exif": {
+    "height": 427,
+    "make": "Canon",
+    "model": "Canon EOS R6",
+    "modified": "2026:11:21 22:40:57",
+    "serial": "032021001234",
+    "software": "Adobe Photoshop 25.0 (Windows)",
+    "taken": "2026:11:20 10:02:11",
+    "thumbnail": true,
+    "width": 640
+   },
+   "flags": [
+    {
+     "code": "edited",
+     "level": "medium",
+     "text": "Edited in Adobe Photoshop 25.0 (Windows)"
+    },
+    {
+     "code": "composite",
+     "level": "medium",
+     "text": "Built from other images: the file lists 2 source document(s)"
+    },
+    {
+     "code": "resaved",
+     "level": "low",
+     "text": "Saved again at 2026:11:21 22:40:57, after it was taken at 2026:11:20 10:02:11"
+    },
+    {
+     "code": "resized",
+     "level": "low",
+     "text": "Camera recorded 640x427, the file is 500x427"
+    },
+    {
+     "code": "thumbnail",
+     "level": "high",
+     "text": "The embedded thumbnail has a different shape from the image: it was cropped after capture, and the thumbnail may still show the original"
+    }
+   ],
+   "format": "JPEG",
+   "jpeg": {
+    "adobe": false,
+    "comments": [],
+    "progressive": false,
+    "quality": 88,
+    "standard_tables": true,
+    "tables": 2
+   },
+   "pixels": [
+    500,
+    427
+   ],
+   "text": {},
+   "thumbnail": [
+    160,
+    107
+   ],
+   "xmp": {
+    "ancestors": 2,
+    "create_date": "2026-11-20T10:02:11+05:00",
+    "creator_tool": "Adobe Photoshop 25.0 (Windows)",
+    "history": [
+     "Adobe Photoshop 25.0 (Windows)",
+     "Adobe Photoshop Lightroom Classic 13.0"
+    ],
+    "modify_date": "2026-11-21T22:40:57+05:00",
+    "source_type": null
+   }
+  },
+  "plain.jpg": {
+   "exif": {},
+   "flags": [
+    {
+     "code": "none",
+     "level": "info",
+     "text": "No camera metadata. Normal for screenshots, messenger downloads and exports; it neither proves nor disproves anything"
+    }
+   ],
+   "format": "JPEG",
+   "jpeg": {
+    "adobe": false,
+    "comments": [],
+    "progressive": false,
+    "quality": 90,
+    "standard_tables": true,
+    "tables": 2
+   },
+   "pixels": [
+    640,
+    427
+   ],
+   "text": {},
+   "thumbnail": null,
+   "xmp": null
+  },
+  "plain.png": {
+   "exif": {},
+   "flags": [
+    {
+     "code": "none",
+     "level": "info",
+     "text": "No camera metadata. Normal for screenshots, messenger downloads and exports; it neither proves nor disproves anything"
+    }
+   ],
+   "format": "PNG",
+   "jpeg": null,
+   "pixels": [
+    640,
+    427
+   ],
+   "text": {},
+   "thumbnail": null,
+   "xmp": null
+  },
+  "spliced.jpg": {
+   "exif": {},
+   "flags": [
+    {
+     "code": "none",
+     "level": "info",
+     "text": "No camera metadata. Normal for screenshots, messenger downloads and exports; it neither proves nor disproves anything"
+    }
+   ],
+   "format": "JPEG",
+   "jpeg": {
+    "adobe": false,
+    "comments": [],
+    "progressive": false,
+    "quality": 95,
+    "standard_tables": true,
+    "tables": 2
+   },
+   "pixels": [
+    640,
+    427
+   ],
+   "text": {},
+   "thumbnail": null,
+   "xmp": null
+  },
+  "texture.jpg": {
+   "exif": {},
+   "flags": [
+    {
+     "code": "none",
+     "level": "info",
+     "text": "No camera metadata. Normal for screenshots, messenger downloads and exports; it neither proves nor disproves anything"
+    }
+   ],
+   "format": "JPEG",
+   "jpeg": {
+    "adobe": false,
+    "comments": [],
+    "progressive": false,
+    "quality": 92,
+    "standard_tables": true,
+    "tables": 2
+   },
+   "pixels": [
+    640,
+    427
+   ],
+   "text": {},
+   "thumbnail": null,
+   "xmp": null
+  }
+ },
+ "now": 1796000000,
+ "pdf": {
+  "signed-ec.pdf": [
+   {
+    "added_after": 0,
+    "byte_range": [
+     0,
+     623,
+     17009,
+     343
+    ],
+    "cert_valid_at_signing": true,
+    "chain": [
+     {
+      "curve": "P-256",
+      "is_ca": false,
+      "issuer": {
+       "C": "KZ",
+       "CN": "ProofID Test Root CA",
+       "O": "ProofID Test"
+      },
+      "key_alg": "EC",
+      "not_after": 2111443200,
+      "not_before": 1793491200,
+      "self_signed": false,
+      "serial": "3e152d6b21c587d3c7174cad6d3f57fd48bc201a",
+      "sig_alg": "ecdsa-with-SHA256",
+      "subject": {
+       "C": "KZ",
+       "CN": "ProofID Test Camera",
+       "O": "ProofID Test Devices"
+      }
+     },
+     {
+      "curve": "P-256",
+      "is_ca": true,
+      "issuer": {
+       "C": "KZ",
+       "CN": "ProofID Test Root CA",
+       "O": "ProofID Test"
+      },
+      "key_alg": "EC",
+      "not_after": 2426803200,
+      "not_before": 1793491200,
+      "self_signed": true,
+      "serial": "0b8eebfc99fac1fcabf967ef88007bcc6dd0c1e1",
+      "sig_alg": "ecdsa-with-SHA256",
+      "subject": {
+       "C": "KZ",
+       "CN": "ProofID Test Root CA",
+       "O": "ProofID Test"
+      }
+     }
+    ],
+    "chain_complete": true,
+    "chain_links": [
+     "valid",
+     "valid"
+    ],
+    "covers_whole_file": true,
+    "date": "2026-12-01 12:00:00 +05:00",
+    "digest_alg": "sha256",
+    "integrity": "intact",
+    "location": "Almaty",
+    "name": "ProofID Test Camera",
+    "reason": "Diploma issued",
+    "sig_alg": "ecdsa-with-SHA256",
+    "signature": "valid",
+    "signing_time": 1796592243,
+    "subfilter": "adbe.pkcs7.detached"
+   }
+  ],
+  "signed-modified.pdf": [
+   {
+    "added_after": 107,
+    "byte_range": [
+     0,
+     629,
+     17015,
+     343
+    ],
+    "cert_valid_at_signing": true,
+    "chain": [
+     {
+      "curve": null,
+      "is_ca": false,
+      "issuer": {
+       "C": "KZ",
+       "CN": "ProofID Test Root CA",
+       "O": "ProofID Test"
+      },
+      "key_alg": "RSA",
+      "not_after": 2111443200,
+      "not_before": 1793491200,
+      "self_signed": false,
+      "serial": "2faf98bdd344c1bf4af3b256479dd5c139cc1bd8",
+      "sig_alg": "ecdsa-with-SHA256",
+      "subject": {
+       "C": "KZ",
+       "CN": "Test University Registrar",
+       "O": "Test University"
+      }
+     },
+     {
+      "curve": "P-256",
+      "is_ca": true,
+      "issuer": {
+       "C": "KZ",
+       "CN": "ProofID Test Root CA",
+       "O": "ProofID Test"
+      },
+      "key_alg": "EC",
+      "not_after": 2426803200,
+      "not_before": 1793491200,
+      "self_signed": true,
+      "serial": "0b8eebfc99fac1fcabf967ef88007bcc6dd0c1e1",
+      "sig_alg": "ecdsa-with-SHA256",
+      "subject": {
+       "C": "KZ",
+       "CN": "ProofID Test Root CA",
+       "O": "ProofID Test"
+      }
+     }
+    ],
+    "chain_complete": true,
+    "chain_links": [
+     "valid",
+     "valid"
+    ],
+    "covers_whole_file": false,
+    "date": "2026-12-01 12:00:00 +05:00",
+    "digest_alg": "sha256",
+    "integrity": "intact",
+    "location": "Almaty",
+    "name": "Test University Registrar",
+    "reason": "Diploma issued",
+    "sig_alg": "RSA",
+    "signature": "valid",
+    "signing_time": 1796592243,
+    "subfilter": "adbe.pkcs7.detached"
+   }
+  ],
+  "signed-tampered.pdf": [
+   {
+    "added_after": 0,
+    "byte_range": [
+     0,
+     629,
+     17015,
+     343
+    ],
+    "cert_valid_at_signing": true,
+    "chain": [
+     {
+      "curve": null,
+      "is_ca": false,
+      "issuer": {
+       "C": "KZ",
+       "CN": "ProofID Test Root CA",
+       "O": "ProofID Test"
+      },
+      "key_alg": "RSA",
+      "not_after": 2111443200,
+      "not_before": 1793491200,
+      "self_signed": false,
+      "serial": "2faf98bdd344c1bf4af3b256479dd5c139cc1bd8",
+      "sig_alg": "ecdsa-with-SHA256",
+      "subject": {
+       "C": "KZ",
+       "CN": "Test University Registrar",
+       "O": "Test University"
+      }
+     },
+     {
+      "curve": "P-256",
+      "is_ca": true,
+      "issuer": {
+       "C": "KZ",
+       "CN": "ProofID Test Root CA",
+       "O": "ProofID Test"
+      },
+      "key_alg": "EC",
+      "not_after": 2426803200,
+      "not_before": 1793491200,
+      "self_signed": true,
+      "serial": "0b8eebfc99fac1fcabf967ef88007bcc6dd0c1e1",
+      "sig_alg": "ecdsa-with-SHA256",
+      "subject": {
+       "C": "KZ",
+       "CN": "ProofID Test Root CA",
+       "O": "ProofID Test"
+      }
+     }
+    ],
+    "chain_complete": true,
+    "chain_links": [
+     "valid",
+     "valid"
+    ],
+    "covers_whole_file": true,
+    "date": "2026-12-01 12:00:00 +05:00",
+    "digest_alg": "sha256",
+    "integrity": "modified",
+    "location": "Almaty",
+    "name": "Test University Registrar",
+    "reason": "Diploma issued",
+    "sig_alg": "RSA",
+    "signature": "valid",
+    "signing_time": 1796592243,
+    "subfilter": "adbe.pkcs7.detached"
+   }
+  ],
+  "signed.pdf": [
+   {
+    "added_after": 0,
+    "byte_range": [
+     0,
+     629,
+     17015,
+     343
+    ],
+    "cert_valid_at_signing": true,
+    "chain": [
+     {
+      "curve": null,
+      "is_ca": false,
+      "issuer": {
+       "C": "KZ",
+       "CN": "ProofID Test Root CA",
+       "O": "ProofID Test"
+      },
+      "key_alg": "RSA",
+      "not_after": 2111443200,
+      "not_before": 1793491200,
+      "self_signed": false,
+      "serial": "2faf98bdd344c1bf4af3b256479dd5c139cc1bd8",
+      "sig_alg": "ecdsa-with-SHA256",
+      "subject": {
+       "C": "KZ",
+       "CN": "Test University Registrar",
+       "O": "Test University"
+      }
+     },
+     {
+      "curve": "P-256",
+      "is_ca": true,
+      "issuer": {
+       "C": "KZ",
+       "CN": "ProofID Test Root CA",
+       "O": "ProofID Test"
+      },
+      "key_alg": "EC",
+      "not_after": 2426803200,
+      "not_before": 1793491200,
+      "self_signed": true,
+      "serial": "0b8eebfc99fac1fcabf967ef88007bcc6dd0c1e1",
+      "sig_alg": "ecdsa-with-SHA256",
+      "subject": {
+       "C": "KZ",
+       "CN": "ProofID Test Root CA",
+       "O": "ProofID Test"
+      }
+     }
+    ],
+    "chain_complete": true,
+    "chain_links": [
+     "valid",
+     "valid"
+    ],
+    "covers_whole_file": true,
+    "date": "2026-12-01 12:00:00 +05:00",
+    "digest_alg": "sha256",
+    "integrity": "intact",
+    "location": "Almaty",
+    "name": "Test University Registrar",
+    "reason": "Diploma issued",
+    "sig_alg": "RSA",
+    "signature": "valid",
+    "signing_time": 1796592243,
+    "subfilter": "adbe.pkcs7.detached"
+   }
+  ]
+ },
+ "pixels": {
+  "ai-sd.png": null,
+  "c2pa-ai.jpg": {
+   "copymove": {
+    "blocks": 1649,
+    "found": false,
+    "votes": 2
+   },
+   "ela": {
+    "box": [
+     128,
+     128,
+     400,
+     320
+    ],
+    "cells": 600,
+    "mean": 1.533,
+    "outliers": 6
+   },
+   "height": 320,
+   "width": 480
+  },
+  "c2pa-camera.jpg": {
+   "copymove": {
+    "blocks": 1678,
+    "found": false,
+    "votes": 2
+   },
+   "ela": {
+    "box": [
+     448,
+     288,
+     464,
+     304
+    ],
+    "cells": 600,
+    "mean": 1.689,
+    "outliers": 1
+   },
+   "height": 320,
+   "width": 480
+  },
+  "c2pa-forged.jpg": {
+   "copymove": {
+    "blocks": 1678,
+    "found": false,
+    "votes": 2
+   },
+   "ela": {
+    "box": [
+     448,
+     288,
+     464,
+     304
+    ],
+    "cells": 600,
+    "mean": 1.689,
+    "outliers": 1
+   },
+   "height": 320,
+   "width": 480
+  },
+  "c2pa-tampered.jpg": {
+   "copymove": {
+    "blocks": 2299,
+    "found": false,
+    "votes": 2
+   },
+   "ela": {
+    "box": [
+     288,
+     0,
+     432,
+     304
+    ],
+    "cells": 600,
+    "mean": 1.76,
+    "outliers": 3
+   },
+   "height": 320,
+   "width": 480
+  },
+  "c2pa.png": null,
+  "copymove.jpg": {
+   "copymove": {
+    "blocks": 130671,
+    "dst": [
+     316,
+     30,
+     388,
+     90
+    ],
+    "found": true,
+    "shift": [
+     255,
+     -165
+    ],
+    "src": [
+     61,
+     195,
+     133,
+     255
+    ],
+    "votes": 411
+   },
+   "ela": {
+    "box": [
+     272,
+     80,
+     480,
+     320
+    ],
+    "cells": 600,
+    "mean": 2.364,
+    "outliers": 5
+   },
+   "height": 320,
+   "width": 480
+  },
+  "exif-camera.jpg": {
+   "copymove": {
+    "blocks": 103127,
+    "found": false,
+    "votes": 1
+   },
+   "ela": {
+    "box": [
+     16,
+     288,
+     256,
+     320
+    ],
+    "cells": 600,
+    "mean": 2.061,
+    "outliers": 5
+   },
+   "height": 320,
+   "width": 480
+  },
+  "exif-edited.jpg": {
+   "copymove": {
+    "blocks": 173303,
+    "found": false,
+    "votes": 1
+   },
+   "ela": {
+    "box": [
+     32,
+     304,
+     464,
+     400
+    ],
+    "cells": 750,
+    "mean": 1.95,
+    "outliers": 7
+   },
+   "height": 410,
+   "width": 480
+  },
+  "plain.jpg": {
+   "copymove": {
+    "blocks": 1678,
+    "found": false,
+    "votes": 2
+   },
+   "ela": {
+    "box": [
+     448,
+     288,
+     464,
+     304
+    ],
+    "cells": 600,
+    "mean": 1.689,
+    "outliers": 1
+   },
+   "height": 320,
+   "width": 480
+  },
+  "plain.png": null,
+  "signed-ec.pdf": null,
+  "signed-modified.pdf": null,
+  "signed-tampered.pdf": null,
+  "signed.pdf": null,
+  "spliced.jpg": {
+   "copymove": {
+    "blocks": 130512,
+    "found": false,
+    "votes": 1
+   },
+   "ela": {
+    "box": [
+     272,
+     128,
+     288,
+     144
+    ],
+    "cells": 600,
+    "mean": 2.309,
+    "outliers": 1
+   },
+   "height": 320,
+   "width": 480
+  },
+  "texture.jpg": {
+   "copymove": {
+    "blocks": 132466,
+    "found": false,
+    "votes": 1
+   },
+   "ela": {
+    "box": [
+     64,
+     128,
+     480,
+     320
+    ],
+    "cells": 600,
+    "mean": 2.268,
+    "outliers": 7
+   },
+   "height": 320,
+   "width": 480
+  }
+ },
+ "proof": {
+  "file": {
+   "name": "plain.jpg",
+   "sha256": "2989bb99c8eb781fe7aa0702f0cdf699c0f7477bdee0ece9c92b7bf46f6e54f5",
+   "size": 27907
+  },
+  "note": "parity — заметка",
+  "proofid": 1,
+  "sig": "jS3ylOc_wW35ik69FW3a7TO-6V-OHoxyAEcZbHdcce9bd4yoTZTJNEdAjqT_qUPy5--dZL15PHprMZsodKOLCg",
+  "signed_at": "2026-12-07T10:00:00Z",
+  "signer": {
+   "id": "56475aa75463474c",
+   "key": "A6EHv_POEL4dcN0Y50vAmWfk1jCbpQ1fHdyGZBJVMbg",
+   "name": "Parity Тест"
+  }
+ },
+ "registry": {
+  "proofid-registry": 1,
+  "proofs": [
+   {
+    "file": {
+     "name": "plain.jpg",
+     "sha256": "2989bb99c8eb781fe7aa0702f0cdf699c0f7477bdee0ece9c92b7bf46f6e54f5",
+     "size": 27907
+    },
+    "note": "parity — заметка",
+    "proofid": 1,
+    "sig": "jS3ylOc_wW35ik69FW3a7TO-6V-OHoxyAEcZbHdcce9bd4yoTZTJNEdAjqT_qUPy5--dZL15PHprMZsodKOLCg",
+    "signed_at": "2026-12-07T10:00:00Z",
+    "signer": {
+     "id": "56475aa75463474c",
+     "key": "A6EHv_POEL4dcN0Y50vAmWfk1jCbpQ1fHdyGZBJVMbg",
+     "name": "Parity Тест"
+    }
+   },
+   {
+    "file": {
+     "name": "plain.png",
+     "sha256": "c5e4b9a526010231eadcede3ca00a3520cd74d6646165ec818a13d695be3e2a7",
+     "size": 246394
+    },
+    "note": "",
+    "proofid": 1,
+    "sig": "jCbrRxd7uRpZDgyxptwSmjH0JGZTUZ9Ukc_SPJ0L1RgZxGPPAWDUneWUks36HanP4VVDxC2zybFbB0uj8SMRAg",
+    "signed_at": "2026-12-07T10:00:00Z",
+    "signer": {
+     "id": "56475aa75463474c",
+     "key": "A6EHv_POEL4dcN0Y50vAmWfk1jCbpQ1fHdyGZBJVMbg",
+     "name": "Someone Else"
+    }
+   }
+  ],
+  "signers": [
+   {
+    "added": "2026-12-07",
+    "id": "56475aa75463474c",
+    "key": "A6EHv_POEL4dcN0Y50vAmWfk1jCbpQ1fHdyGZBJVMbg",
+    "name": "Parity Тест",
+    "url": "https://example.org/me"
+   }
+  ]
+ }
+}
