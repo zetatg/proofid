@@ -156,6 +156,9 @@ main { flex: 1; width: 100%; max-width: 1180px; margin: 0 auto; padding: 8px cla
   animation: thump .4s cubic-bezier(.2, 1.6, .4, 1) both .1s;
 }
 [data-theme="darkroom"] .stamp { mix-blend-mode: normal; }
+.tabs + #lang { margin-left: 0; }
+:lang(ru) .stamp { font-size: clamp(24px, 3.6vw, 40px); }
+:lang(ru) .stamp[data-s="AI-GENERATED"] { font-size: clamp(26px, 3.8vw, 42px); }
 @keyframes thump { from { transform: rotate(-6deg) scale(1.6); opacity: 0; } }
 .stamp[data-s="VERIFIED"] { --c: var(--ok); } .stamp[data-s="ALTERED"] { --c: var(--bad); }
 .stamp[data-s="AI-GENERATED"] { --c: var(--ai); font-size: clamp(26px, 3.6vw, 40px); } .stamp[data-s="SUSPICIOUS"] { --c: var(--warn); }

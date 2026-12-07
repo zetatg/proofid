@@ -1,6 +1,7 @@
 // ProofID web app: Verify, Sign, Registry. Every check runs here, in the browser.
 import { check, verdict, kind } from "./check.js";
 import * as P from "./proof.js";
+import { tr } from "./i18n.js";
 import { copymove, elaStats, loadImage, toGray, ela as elaImage } from "./pixels.js";
 
 const $ = (s, el = document) => el.querySelector(s);
@@ -188,8 +189,8 @@ function setView(v, mode) {
       ctx.setLineDash([]); ctx.fillStyle = color; ctx.font = `700 ${13 * devicePixelRatio}px "Anonymous Pro", monospace`;
       ctx.fillText(label, x0 * k + 4, y0 * k - 6 * devicePixelRatio < 12 ? y1 * k + 16 * devicePixelRatio : y0 * k - 6 * devicePixelRatio);
     };
-    box(cm.src, css.getPropertyValue("--warn").trim() || "#a35f00", "SOURCE");
-    box(cm.dst, css.getPropertyValue("--bad").trim() || "#b3261e", "COPY");
+    box(cm.src, css.getPropertyValue("--warn").trim() || "#a35f00", tr("SOURCE"));
+    box(cm.dst, css.getPropertyValue("--bad").trim() || "#b3261e", tr("COPY"));
   };
   img.onload = draw; if (img.complete) draw();
   note.textContent = { original: "", ela: "Error levels: bright areas changed more when re-saved. Edges and fine texture are always bright; look for a patch that glows differently from similar surroundings.", clone: "The dashed boxes mark an area that appears twice in the image.", thumb: "The preview the camera stored inside the file. If it shows more than the photo, the photo was cropped." }[mode];
@@ -339,7 +340,7 @@ async function renderSign() {
       const pw = $("#xpw").value; if (pw.length < 8) return toast("Use a passphrase of at least 8 characters");
       download(`${myKey.name.toLowerCase().replace(/[^a-z0-9а-яёәғқңөұүһі]+/gi, "-")}.proofkey`, JSON.stringify(await P.lock(myKey, pw), null, 2)); $("#xpw").value = "";
     };
-    $("#kforget").onclick = () => { if (confirm("Forget this key in this browser? Without a backup you can't sign as this key again.")) { myKey = null; store.set(KEY, null); renderSign(); } };
+    $("#kforget").onclick = () => { if (confirm(tr("Forget this key in this browser? Without a backup you can't sign as this key again."))) { myKey = null; store.set(KEY, null); renderSign(); } };
   }
   sc.innerHTML = `<h2>Sign a file</h2><p>Your proof records the file's SHA-256 fingerprint, your name and the time. The file itself never leaves your computer.</p>
     <label class="field"><span>Note (optional, public)</span><textarea id="snote" rows="2" maxlength="300" placeholder="e.g. Original photo, taken in Almaty"></textarea></label>
