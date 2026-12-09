@@ -49,7 +49,7 @@
     "not_after": 2111443200,
     "not_before": 1793491200,
     "self_signed": false,
-    "serial": "3e152d6b21c587d3c7174cad6d3f57fd48bc201a",
+    "serial": "40b884d5579e02a9204ede7baf99df67983adb59",
     "sig_alg": "ecdsa-with-SHA256",
     "subject": {
      "C": "KZ",
@@ -97,7 +97,7 @@
     "not_after": 2111443200,
     "not_before": 1793491200,
     "self_signed": false,
-    "serial": "3e152d6b21c587d3c7174cad6d3f57fd48bc201a",
+    "serial": "40b884d5579e02a9204ede7baf99df67983adb59",
     "sig_alg": "ecdsa-with-SHA256",
     "subject": {
      "C": "KZ",
@@ -145,7 +145,7 @@
     "not_after": 2111443200,
     "not_before": 1793491200,
     "self_signed": false,
-    "serial": "3e152d6b21c587d3c7174cad6d3f57fd48bc201a",
+    "serial": "40b884d5579e02a9204ede7baf99df67983adb59",
     "sig_alg": "ecdsa-with-SHA256",
     "subject": {
      "C": "KZ",
@@ -193,7 +193,7 @@
     "not_after": 2111443200,
     "not_before": 1793491200,
     "self_signed": false,
-    "serial": "3e152d6b21c587d3c7174cad6d3f57fd48bc201a",
+    "serial": "40b884d5579e02a9204ede7baf99df67983adb59",
     "sig_alg": "ecdsa-with-SHA256",
     "subject": {
      "C": "KZ",
@@ -241,7 +241,7 @@
     "not_after": 2111443200,
     "not_before": 1793491200,
     "self_signed": false,
-    "serial": "3e152d6b21c587d3c7174cad6d3f57fd48bc201a",
+    "serial": "40b884d5579e02a9204ede7baf99df67983adb59",
     "sig_alg": "ecdsa-with-SHA256",
     "subject": {
      "C": "KZ",
@@ -283,8 +283,8 @@
     "format": "PNG",
     "kind": "image",
     "name": "ai-sd.png",
-    "sha256": "c6b27490df86cba241b6adc6a3830fdea48d0e536495b80b94d9f8bd60724bf3",
-    "size": 246546
+    "sha256": "7656e929fa8ee6b24c14fa111ad8884ce55b7751d270a5f574268f0ea1daeda7",
+    "size": 520017
    },
    "meta": {
     "exif": {},
@@ -302,7 +302,7 @@
      427
     ],
     "text": {
-     "parameters": "a cozy cabin in the mountains, golden hour\nSteps: 30, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 1234567, Model: sdxl_base_1.0"
+     "parameters": "aerial view of a ring-shaped tech campus, golden hour\nSteps: 30, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 1234567, Model: sdxl_base_1.0"
     },
     "thumbnail": null,
     "xmp": null
@@ -366,7 +366,7 @@
      "not_after": 2111443200,
      "not_before": 1793491200,
      "self_signed": false,
-     "serial": "3e152d6b21c587d3c7174cad6d3f57fd48bc201a",
+     "serial": "40b884d5579e02a9204ede7baf99df67983adb59",
      "sig_alg": "ecdsa-with-SHA256",
      "subject": {
       "C": "KZ",
@@ -381,8 +381,8 @@
     "format": "JPEG",
     "kind": "image",
     "name": "c2pa-ai.jpg",
-    "sha256": "ff27633a9a3a9971199df10f1403cfa8b37fee39dc4342248f0bd79518178f50",
-    "size": 26101
+    "sha256": "e024ece0116ce186af22ee995cdfab0052af91bb798cafd6de7e4a4416c53741",
+    "size": 73370
    },
    "meta": {
     "exif": {},
@@ -412,20 +412,20 @@
    },
    "pixels": {
     "copymove": {
-     "blocks": 1649,
+     "blocks": 66658,
      "found": false,
      "votes": 2
     },
     "ela": {
      "box": [
-      128,
-      128,
-      400,
-      320
+      208,
+      208,
+      448,
+      240
      ],
      "cells": 600,
-     "mean": 1.533,
-     "outliers": 6
+     "mean": 2.918,
+     "outliers": 5
     },
     "height": 320,
     "width": 480
@@ -488,7 +488,7 @@
      "not_after": 2111443200,
      "not_before": 1793491200,
      "self_signed": false,
-     "serial": "3e152d6b21c587d3c7174cad6d3f57fd48bc201a",
+     "serial": "40b884d5579e02a9204ede7baf99df67983adb59",
      "sig_alg": "ecdsa-with-SHA256",
      "subject": {
       "C": "KZ",
@@ -503,8 +503,8 @@
     "format": "JPEG",
     "kind": "image",
     "name": "c2pa-camera.jpg",
-    "sha256": "e495d05d9afdc848d2bd5997bf77fd79dd3fdcb7a3ac77aa8f31b5c218ef7ea5",
-    "size": 30140
+    "sha256": "89a013abfdb06db30ad8518b034d3fa899cde046e7a8965358f2146b8e9de26d",
+    "size": 119533
    },
    "meta": {
     "exif": {},
@@ -534,20 +534,15 @@
    },
    "pixels": {
     "copymove": {
-     "blocks": 1678,
+     "blocks": 106103,
      "found": false,
-     "votes": 2
+     "votes": 1
     },
     "ela": {
-     "box": [
-      448,
-      288,
-      464,
-      304
-     ],
+     "box": null,
      "cells": 600,
-     "mean": 1.689,
-     "outliers": 1
+     "mean": 3.879,
+     "outliers": 0
     },
     "height": 320,
     "width": 480
@@ -606,7 +601,7 @@
      "not_after": 2111443200,
      "not_before": 1793491200,
      "self_signed": false,
-     "serial": "3e152d6b21c587d3c7174cad6d3f57fd48bc201a",
+     "serial": "40b884d5579e02a9204ede7baf99df67983adb59",
      "sig_alg": "ecdsa-with-SHA256",
      "subject": {
       "C": "KZ",
@@ -621,8 +616,8 @@
     "format": "JPEG",
     "kind": "image",
     "name": "c2pa-forged.jpg",
-    "sha256": "486f5c1e45afa9e3aa64e4bc6c855c45c35d3af03ce52157fcdccfe5de8ddf29",
-    "size": 30140
+    "sha256": "d5107fc70a94cccc2bf32f80f2ff81cb22be66cff98fc29a86e6f9b1c93867c0",
+    "size": 119533
    },
    "meta": {
     "exif": {},
@@ -652,20 +647,15 @@
    },
    "pixels": {
     "copymove": {
-     "blocks": 1678,
+     "blocks": 106103,
      "found": false,
-     "votes": 2
+     "votes": 1
     },
     "ela": {
-     "box": [
-      448,
-      288,
-      464,
-      304
-     ],
+     "box": null,
      "cells": 600,
-     "mean": 1.689,
-     "outliers": 1
+     "mean": 3.879,
+     "outliers": 0
     },
     "height": 320,
     "width": 480
@@ -720,7 +710,7 @@
      "not_after": 2111443200,
      "not_before": 1793491200,
      "self_signed": false,
-     "serial": "3e152d6b21c587d3c7174cad6d3f57fd48bc201a",
+     "serial": "40b884d5579e02a9204ede7baf99df67983adb59",
      "sig_alg": "ecdsa-with-SHA256",
      "subject": {
       "C": "KZ",
@@ -735,8 +725,8 @@
     "format": "JPEG",
     "kind": "image",
     "name": "c2pa-tampered.jpg",
-    "sha256": "0e48397fb044a85be025a0ea27825f0464901e3edd404ce392b1ac9d609aaf67",
-    "size": 30140
+    "sha256": "fed262515f2fa50dcf29289ab933b632a7996763e1a4b2be90777dfbe6bab7a8",
+    "size": 119533
    },
    "meta": {
     "exif": {},
@@ -766,20 +756,20 @@
    },
    "pixels": {
     "copymove": {
-     "blocks": 2299,
+     "blocks": 105151,
      "found": false,
-     "votes": 2
+     "votes": 1
     },
     "ela": {
      "box": [
-      288,
-      0,
-      432,
-      304
+      320,
+      80,
+      336,
+      96
      ],
      "cells": 600,
-     "mean": 1.76,
-     "outliers": 3
+     "mean": 3.936,
+     "outliers": 1
     },
     "height": 320,
     "width": 480
@@ -834,7 +824,7 @@
      "not_after": 2111443200,
      "not_before": 1793491200,
      "self_signed": false,
-     "serial": "3e152d6b21c587d3c7174cad6d3f57fd48bc201a",
+     "serial": "40b884d5579e02a9204ede7baf99df67983adb59",
      "sig_alg": "ecdsa-with-SHA256",
      "subject": {
       "C": "KZ",
@@ -849,8 +839,8 @@
     "format": "PNG",
     "kind": "image",
     "name": "c2pa.png",
-    "sha256": "b0d099535a0b0f9b61d23c997eb744fd2e801f8b886b5083224c6a43e599089c",
-    "size": 248620
+    "sha256": "4de81f777a3b5fdce697bae27baca06642b1502977909f0c3a3fedaabd88a053",
+    "size": 522079
    },
    "meta": {
     "exif": {},
@@ -895,8 +885,8 @@
     "format": "JPEG",
     "kind": "image",
     "name": "copymove.jpg",
-    "sha256": "20c647403687c07184dcbddf2a51b2dd3ad4eb2d2579c204a660a2e27bcd754b",
-    "size": 74640
+    "sha256": "019896774dd22a6db641cb8e2dab5e04df17fe73e0de379a7ffe87261168e467",
+    "size": 165722
    },
    "meta": {
     "exif": {},
@@ -926,12 +916,12 @@
    },
    "pixels": {
     "copymove": {
-     "blocks": 130671,
+     "blocks": 100670,
      "dst": [
       316,
-      30,
-      388,
-      90
+      32,
+      389,
+      88
      ],
      "found": true,
      "shift": [
@@ -940,22 +930,17 @@
      ],
      "src": [
       61,
-      195,
-      133,
-      255
+      197,
+      134,
+      253
      ],
-     "votes": 411
+     "votes": 381
     },
     "ela": {
-     "box": [
-      272,
-      80,
-      480,
-      320
-     ],
+     "box": null,
      "cells": 600,
-     "mean": 2.364,
-     "outliers": 5
+     "mean": 5.198,
+     "outliers": 0
     },
     "height": 320,
     "width": 480
@@ -966,7 +951,7 @@
     "reasons": [
      {
       "level": "warn",
-      "text": "Cloned area: the patch at 61,195 appears again at 316,30 (on the 480px-wide preview)"
+      "text": "Cloned area: the patch at 61,197 appears again at 316,32 (on the 480px-wide preview)"
      },
      {
       "level": "info",
@@ -984,8 +969,8 @@
     "format": "JPEG",
     "kind": "image",
     "name": "exif-camera.jpg",
-    "sha256": "f4959cb7aca9cdd15717f63b52ab5b60f173e4638d882f35b34400a7b70c9ecf",
-    "size": 32751
+    "sha256": "e8e01e317f1d56d95face4d469f107486c652c6a73e0cc170afae7bfe246dead",
+    "size": 45297
    },
    "meta": {
     "exif": {
@@ -1021,20 +1006,20 @@
    },
    "pixels": {
     "copymove": {
-     "blocks": 103127,
+     "blocks": 55051,
      "found": false,
-     "votes": 1
+     "votes": 2
     },
     "ela": {
      "box": [
-      16,
-      288,
-      256,
-      320
+      32,
+      208,
+      160,
+      240
      ],
      "cells": 600,
-     "mean": 2.061,
-     "outliers": 5
+     "mean": 2.762,
+     "outliers": 6
     },
     "height": 320,
     "width": 480
@@ -1059,8 +1044,8 @@
     "format": "JPEG",
     "kind": "image",
     "name": "exif-edited.jpg",
-    "sha256": "3938934a29fa9cd1eb231586427c40928b9dcb2f000cb8d02fb59235943bc4d4",
-    "size": 49419
+    "sha256": "f43a94d7a29f9c590c0d9b6c11b069c70289db304b69657c9d5edae9f88adf79",
+    "size": 59658
    },
    "meta": {
     "exif": {
@@ -1133,20 +1118,20 @@
    },
    "pixels": {
     "copymove": {
-     "blocks": 173303,
+     "blocks": 71364,
      "found": false,
      "votes": 1
     },
     "ela": {
      "box": [
-      32,
-      304,
-      464,
-      400
+      16,
+      272,
+      96,
+      304
      ],
      "cells": 750,
-     "mean": 1.95,
-     "outliers": 7
+     "mean": 2.454,
+     "outliers": 5
     },
     "height": 410,
     "width": 480
@@ -1191,8 +1176,8 @@
     "format": "JPEG",
     "kind": "image",
     "name": "plain.jpg",
-    "sha256": "2989bb99c8eb781fe7aa0702f0cdf699c0f7477bdee0ece9c92b7bf46f6e54f5",
-    "size": 27907
+    "sha256": "71559d8a9b551d5ad1cd409be98a49eccfc3ee2303723d604c0ec7ade5b236fa",
+    "size": 117301
    },
    "meta": {
     "exif": {},
@@ -1222,20 +1207,15 @@
    },
    "pixels": {
     "copymove": {
-     "blocks": 1678,
+     "blocks": 106103,
      "found": false,
-     "votes": 2
+     "votes": 1
     },
     "ela": {
-     "box": [
-      448,
-      288,
-      464,
-      304
-     ],
+     "box": null,
      "cells": 600,
-     "mean": 1.689,
-     "outliers": 1
+     "mean": 3.879,
+     "outliers": 0
     },
     "height": 320,
     "width": 480
@@ -1289,8 +1269,8 @@
     "format": "PNG",
     "kind": "image",
     "name": "plain.png",
-    "sha256": "c5e4b9a526010231eadcede3ca00a3520cd74d6646165ec818a13d695be3e2a7",
-    "size": 246394
+    "sha256": "df8e2a02a6fbe02627a65053179da27b8055d429c621f21dcb67498777b4ca4f",
+    "size": 519854
    },
    "meta": {
     "exif": {},
@@ -1344,7 +1324,7 @@
     "format": "PDF",
     "kind": "pdf",
     "name": "signed-ec.pdf",
-    "sha256": "cb97d376b4a90938a22504df9a3370b71ff3773ec08ef28100df5d2ec5af69bc",
+    "sha256": "933889386a54170fb3dff3262f70ba1ba43171f903c8ccd9654fc8e4aab2831c",
     "size": 17352
    },
    "pdf": [
@@ -1370,7 +1350,7 @@
        "not_after": 2111443200,
        "not_before": 1793491200,
        "self_signed": false,
-       "serial": "3e152d6b21c587d3c7174cad6d3f57fd48bc201a",
+       "serial": "40b884d5579e02a9204ede7baf99df67983adb59",
        "sig_alg": "ecdsa-with-SHA256",
        "subject": {
         "C": "KZ",
@@ -1390,7 +1370,7 @@
        "not_after": 2426803200,
        "not_before": 1793491200,
        "self_signed": true,
-       "serial": "0b8eebfc99fac1fcabf967ef88007bcc6dd0c1e1",
+       "serial": "6fdb80a00263a507b465ea2e8d8386d34feb3ba5",
        "sig_alg": "ecdsa-with-SHA256",
        "subject": {
         "C": "KZ",
@@ -1413,7 +1393,7 @@
      "reason": "Diploma issued",
      "sig_alg": "ecdsa-with-SHA256",
      "signature": "valid",
-     "signing_time": 1796592243,
+     "signing_time": 1796853861,
      "subfilter": "adbe.pkcs7.detached"
     }
    ],
@@ -1423,7 +1403,7 @@
     "reasons": [
      {
       "level": "good",
-      "text": "The signature by ProofID Test Camera is valid, signed 2026-12-06"
+      "text": "The signature by ProofID Test Camera is valid, signed 2026-12-09"
      },
      {
       "level": "info",
@@ -1438,7 +1418,7 @@
     "format": "PDF",
     "kind": "pdf",
     "name": "signed-modified.pdf",
-    "sha256": "207612aab52d9cf11e0f4352925fbf935870bacebc00889e06573bd1013121f8",
+    "sha256": "941dd34ef933ce142e56c8520a9586f42c0186d1205b6ee9331f881da4c78815",
     "size": 17465
    },
    "pdf": [
@@ -1464,7 +1444,7 @@
        "not_after": 2111443200,
        "not_before": 1793491200,
        "self_signed": false,
-       "serial": "2faf98bdd344c1bf4af3b256479dd5c139cc1bd8",
+       "serial": "0317504671260344d7a2f897af17ad9fdcdcc1cc",
        "sig_alg": "ecdsa-with-SHA256",
        "subject": {
         "C": "KZ",
@@ -1484,7 +1464,7 @@
        "not_after": 2426803200,
        "not_before": 1793491200,
        "self_signed": true,
-       "serial": "0b8eebfc99fac1fcabf967ef88007bcc6dd0c1e1",
+       "serial": "6fdb80a00263a507b465ea2e8d8386d34feb3ba5",
        "sig_alg": "ecdsa-with-SHA256",
        "subject": {
         "C": "KZ",
@@ -1507,7 +1487,7 @@
      "reason": "Diploma issued",
      "sig_alg": "RSA",
      "signature": "valid",
-     "signing_time": 1796592243,
+     "signing_time": 1796853861,
      "subfilter": "adbe.pkcs7.detached"
     }
    ],
@@ -1521,7 +1501,7 @@
      },
      {
       "level": "good",
-      "text": "The signature by Test University Registrar is valid, signed 2026-12-06"
+      "text": "The signature by Test University Registrar is valid, signed 2026-12-09"
      },
      {
       "level": "info",
@@ -1536,7 +1516,7 @@
     "format": "PDF",
     "kind": "pdf",
     "name": "signed-tampered.pdf",
-    "sha256": "2fab753d26402cda38523351abf1cc129f90a6ab2a5e5128c7aaf531cbe2d646",
+    "sha256": "49c855e48f728a94a48a0cf6435f23779e9e4d0d0407f458b8874bd0f9b1b9f2",
     "size": 17358
    },
    "pdf": [
@@ -1562,7 +1542,7 @@
        "not_after": 2111443200,
        "not_before": 1793491200,
        "self_signed": false,
-       "serial": "2faf98bdd344c1bf4af3b256479dd5c139cc1bd8",
+       "serial": "0317504671260344d7a2f897af17ad9fdcdcc1cc",
        "sig_alg": "ecdsa-with-SHA256",
        "subject": {
         "C": "KZ",
@@ -1582,7 +1562,7 @@
        "not_after": 2426803200,
        "not_before": 1793491200,
        "self_signed": true,
-       "serial": "0b8eebfc99fac1fcabf967ef88007bcc6dd0c1e1",
+       "serial": "6fdb80a00263a507b465ea2e8d8386d34feb3ba5",
        "sig_alg": "ecdsa-with-SHA256",
        "subject": {
         "C": "KZ",
@@ -1605,7 +1585,7 @@
      "reason": "Diploma issued",
      "sig_alg": "RSA",
      "signature": "valid",
-     "signing_time": 1796592243,
+     "signing_time": 1796853861,
      "subfilter": "adbe.pkcs7.detached"
     }
    ],
@@ -1626,7 +1606,7 @@
     "format": "PDF",
     "kind": "pdf",
     "name": "signed.pdf",
-    "sha256": "d68312b4f7fc4e4dca7284b426a3366f49c5f69223afc837d2c6d59d95371324",
+    "sha256": "df617b73a005984335d2f62dcc90bbf497e5a87f0eeaf5503ab0f75e6cf54b7b",
     "size": 17358
    },
    "pdf": [
@@ -1652,7 +1632,7 @@
        "not_after": 2111443200,
        "not_before": 1793491200,
        "self_signed": false,
-       "serial": "2faf98bdd344c1bf4af3b256479dd5c139cc1bd8",
+       "serial": "0317504671260344d7a2f897af17ad9fdcdcc1cc",
        "sig_alg": "ecdsa-with-SHA256",
        "subject": {
         "C": "KZ",
@@ -1672,7 +1652,7 @@
        "not_after": 2426803200,
        "not_before": 1793491200,
        "self_signed": true,
-       "serial": "0b8eebfc99fac1fcabf967ef88007bcc6dd0c1e1",
+       "serial": "6fdb80a00263a507b465ea2e8d8386d34feb3ba5",
        "sig_alg": "ecdsa-with-SHA256",
        "subject": {
         "C": "KZ",
@@ -1695,7 +1675,7 @@
      "reason": "Diploma issued",
      "sig_alg": "RSA",
      "signature": "valid",
-     "signing_time": 1796592243,
+     "signing_time": 1796853861,
      "subfilter": "adbe.pkcs7.detached"
     }
    ],
@@ -1705,7 +1685,7 @@
     "reasons": [
      {
       "level": "good",
-      "text": "The signature by Test University Registrar is valid, signed 2026-12-06"
+      "text": "The signature by Test University Registrar is valid, signed 2026-12-09"
      },
      {
       "level": "info",
@@ -1723,8 +1703,8 @@
     "format": "JPEG",
     "kind": "image",
     "name": "spliced.jpg",
-    "sha256": "6a506bfc15b14f6146ae76ea747cddbf1a2a587ee93e0cb118e92a82fb338288",
-    "size": 98899
+    "sha256": "e3b33600181913d4458a8492ea914115ed75523e9ebb5912c78a87174716760a",
+    "size": 103984
    },
    "meta": {
     "exif": {},
@@ -1754,19 +1734,19 @@
    },
    "pixels": {
     "copymove": {
-     "blocks": 130512,
+     "blocks": 49145,
      "found": false,
      "votes": 1
     },
     "ela": {
      "box": [
-      272,
-      128,
-      288,
-      144
+      160,
+      80,
+      176,
+      96
      ],
      "cells": 600,
-     "mean": 2.309,
+     "mean": 2.635,
      "outliers": 1
     },
     "height": 320,
@@ -1792,8 +1772,8 @@
     "format": "JPEG",
     "kind": "image",
     "name": "texture.jpg",
-    "sha256": "307aac8399cc6307e35be25f614e8af5c7992b80e3790ce9ea81bd25b5b7be9b",
-    "size": 73931
+    "sha256": "9b81cb111636405bc304b4737240ca4be54fee60cd970fef6f744420c9dbbf92",
+    "size": 166192
    },
    "meta": {
     "exif": {},
@@ -1823,20 +1803,15 @@
    },
    "pixels": {
     "copymove": {
-     "blocks": 132466,
+     "blocks": 99244,
      "found": false,
-     "votes": 1
+     "votes": 0
     },
     "ela": {
-     "box": [
-      64,
-      128,
-      480,
-      320
-     ],
+     "box": null,
      "cells": 600,
-     "mean": 2.268,
-     "outliers": 7
+     "mean": 5.202,
+     "outliers": 0
     },
     "height": 320,
     "width": 480
@@ -1868,12 +1843,12 @@
   }
  },
  "copymove_copymove.jpg": {
-  "blocks": 130671,
+  "blocks": 100670,
   "dst": [
    316,
-   30,
-   388,
-   90
+   32,
+   389,
+   88
   ],
   "found": true,
   "shift": [
@@ -1882,16 +1857,16 @@
   ],
   "src": [
    61,
-   195,
-   133,
-   255
+   197,
+   134,
+   253
   ],
-  "votes": 411
+  "votes": 381
  },
  "copymove_texture.jpg": {
-  "blocks": 132466,
+  "blocks": 99244,
   "found": false,
-  "votes": 1
+  "votes": 0
  },
  "ela_synthetic": {
   "box": [
@@ -1996,12 +1971,12 @@
   "public": "A6EHv_POEL4dcN0Y50vAmWfk1jCbpQ1fHdyGZBJVMbg"
  },
  "locked": {
-  "ct": "6DdG9MTI3CKMwr8ouJpmcLo09W8feiaskwBQRjje7wPUov_NfJJmObw_02sHZ0Sz",
-  "iv": "renWpHnkoJGYBXr6",
+  "ct": "NAQRZAEzR9vnYDxxGT0GJTP2N7pYBRTo6KQ4fIfzMuNL7h-yRoFi0rM6T8AbXjqu",
+  "iv": "ZgQYgPk4fCO0ceuj",
   "kdf": {
    "alg": "pbkdf2-sha256",
    "iter": 1000,
-   "salt": "3Am_n0S46ACtOGzsqIU_ow"
+   "salt": "twY9jppiHYVsvQnLMYOp8w"
   },
   "name": "Parity Тест",
   "proofid-key": 1,
@@ -2024,7 +1999,7 @@
     427
    ],
    "text": {
-    "parameters": "a cozy cabin in the mountains, golden hour\nSteps: 30, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 1234567, Model: sdxl_base_1.0"
+    "parameters": "aerial view of a ring-shaped tech campus, golden hour\nSteps: 30, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 1234567, Model: sdxl_base_1.0"
    },
    "thumbnail": null,
    "xmp": null
@@ -2402,7 +2377,7 @@
       "not_after": 2111443200,
       "not_before": 1793491200,
       "self_signed": false,
-      "serial": "3e152d6b21c587d3c7174cad6d3f57fd48bc201a",
+      "serial": "40b884d5579e02a9204ede7baf99df67983adb59",
       "sig_alg": "ecdsa-with-SHA256",
       "subject": {
        "C": "KZ",
@@ -2422,7 +2397,7 @@
       "not_after": 2426803200,
       "not_before": 1793491200,
       "self_signed": true,
-      "serial": "0b8eebfc99fac1fcabf967ef88007bcc6dd0c1e1",
+      "serial": "6fdb80a00263a507b465ea2e8d8386d34feb3ba5",
       "sig_alg": "ecdsa-with-SHA256",
       "subject": {
        "C": "KZ",
@@ -2445,7 +2420,7 @@
     "reason": "Diploma issued",
     "sig_alg": "ecdsa-with-SHA256",
     "signature": "valid",
-    "signing_time": 1796592243,
+    "signing_time": 1796853861,
     "subfilter": "adbe.pkcs7.detached"
    }
   ],
@@ -2472,7 +2447,7 @@
       "not_after": 2111443200,
       "not_before": 1793491200,
       "self_signed": false,
-      "serial": "2faf98bdd344c1bf4af3b256479dd5c139cc1bd8",
+      "serial": "0317504671260344d7a2f897af17ad9fdcdcc1cc",
       "sig_alg": "ecdsa-with-SHA256",
       "subject": {
        "C": "KZ",
@@ -2492,7 +2467,7 @@
       "not_after": 2426803200,
       "not_before": 1793491200,
       "self_signed": true,
-      "serial": "0b8eebfc99fac1fcabf967ef88007bcc6dd0c1e1",
+      "serial": "6fdb80a00263a507b465ea2e8d8386d34feb3ba5",
       "sig_alg": "ecdsa-with-SHA256",
       "subject": {
        "C": "KZ",
@@ -2515,7 +2490,7 @@
     "reason": "Diploma issued",
     "sig_alg": "RSA",
     "signature": "valid",
-    "signing_time": 1796592243,
+    "signing_time": 1796853861,
     "subfilter": "adbe.pkcs7.detached"
    }
   ],
@@ -2542,7 +2517,7 @@
       "not_after": 2111443200,
       "not_before": 1793491200,
       "self_signed": false,
-      "serial": "2faf98bdd344c1bf4af3b256479dd5c139cc1bd8",
+      "serial": "0317504671260344d7a2f897af17ad9fdcdcc1cc",
       "sig_alg": "ecdsa-with-SHA256",
       "subject": {
        "C": "KZ",
@@ -2562,7 +2537,7 @@
       "not_after": 2426803200,
       "not_before": 1793491200,
       "self_signed": true,
-      "serial": "0b8eebfc99fac1fcabf967ef88007bcc6dd0c1e1",
+      "serial": "6fdb80a00263a507b465ea2e8d8386d34feb3ba5",
       "sig_alg": "ecdsa-with-SHA256",
       "subject": {
        "C": "KZ",
@@ -2585,7 +2560,7 @@
     "reason": "Diploma issued",
     "sig_alg": "RSA",
     "signature": "valid",
-    "signing_time": 1796592243,
+    "signing_time": 1796853861,
     "subfilter": "adbe.pkcs7.detached"
    }
   ],
@@ -2612,7 +2587,7 @@
       "not_after": 2111443200,
       "not_before": 1793491200,
       "self_signed": false,
-      "serial": "2faf98bdd344c1bf4af3b256479dd5c139cc1bd8",
+      "serial": "0317504671260344d7a2f897af17ad9fdcdcc1cc",
       "sig_alg": "ecdsa-with-SHA256",
       "subject": {
        "C": "KZ",
@@ -2632,7 +2607,7 @@
       "not_after": 2426803200,
       "not_before": 1793491200,
       "self_signed": true,
-      "serial": "0b8eebfc99fac1fcabf967ef88007bcc6dd0c1e1",
+      "serial": "6fdb80a00263a507b465ea2e8d8386d34feb3ba5",
       "sig_alg": "ecdsa-with-SHA256",
       "subject": {
        "C": "KZ",
@@ -2655,7 +2630,7 @@
     "reason": "Diploma issued",
     "sig_alg": "RSA",
     "signature": "valid",
-    "signing_time": 1796592243,
+    "signing_time": 1796853861,
     "subfilter": "adbe.pkcs7.detached"
    }
   ]
@@ -2664,80 +2639,70 @@
   "ai-sd.png": null,
   "c2pa-ai.jpg": {
    "copymove": {
-    "blocks": 1649,
+    "blocks": 66658,
     "found": false,
     "votes": 2
    },
    "ela": {
     "box": [
-     128,
-     128,
-     400,
-     320
+     208,
+     208,
+     448,
+     240
     ],
     "cells": 600,
-    "mean": 1.533,
-    "outliers": 6
+    "mean": 2.918,
+    "outliers": 5
    },
    "height": 320,
    "width": 480
   },
   "c2pa-camera.jpg": {
    "copymove": {
-    "blocks": 1678,
+    "blocks": 106103,
     "found": false,
-    "votes": 2
+    "votes": 1
    },
    "ela": {
-    "box": [
-     448,
-     288,
-     464,
-     304
-    ],
+    "box": null,
     "cells": 600,
-    "mean": 1.689,
-    "outliers": 1
+    "mean": 3.879,
+    "outliers": 0
    },
    "height": 320,
    "width": 480
   },
   "c2pa-forged.jpg": {
    "copymove": {
-    "blocks": 1678,
+    "blocks": 106103,
     "found": false,
-    "votes": 2
+    "votes": 1
    },
    "ela": {
-    "box": [
-     448,
-     288,
-     464,
-     304
-    ],
+    "box": null,
     "cells": 600,
-    "mean": 1.689,
-    "outliers": 1
+    "mean": 3.879,
+    "outliers": 0
    },
    "height": 320,
    "width": 480
   },
   "c2pa-tampered.jpg": {
    "copymove": {
-    "blocks": 2299,
+    "blocks": 105151,
     "found": false,
-    "votes": 2
+    "votes": 1
    },
    "ela": {
     "box": [
-     288,
-     0,
-     432,
-     304
+     320,
+     80,
+     336,
+     96
     ],
     "cells": 600,
-    "mean": 1.76,
-    "outliers": 3
+    "mean": 3.936,
+    "outliers": 1
    },
    "height": 320,
    "width": 480
@@ -2745,12 +2710,12 @@
   "c2pa.png": null,
   "copymove.jpg": {
    "copymove": {
-    "blocks": 130671,
+    "blocks": 100670,
     "dst": [
      316,
-     30,
-     388,
-     90
+     32,
+     389,
+     88
     ],
     "found": true,
     "shift": [
@@ -2759,82 +2724,72 @@
     ],
     "src": [
      61,
-     195,
-     133,
-     255
+     197,
+     134,
+     253
     ],
-    "votes": 411
+    "votes": 381
    },
    "ela": {
-    "box": [
-     272,
-     80,
-     480,
-     320
-    ],
+    "box": null,
     "cells": 600,
-    "mean": 2.364,
-    "outliers": 5
+    "mean": 5.198,
+    "outliers": 0
    },
    "height": 320,
    "width": 480
   },
   "exif-camera.jpg": {
    "copymove": {
-    "blocks": 103127,
+    "blocks": 55051,
     "found": false,
-    "votes": 1
+    "votes": 2
    },
    "ela": {
     "box": [
-     16,
-     288,
-     256,
-     320
+     32,
+     208,
+     160,
+     240
     ],
     "cells": 600,
-    "mean": 2.061,
-    "outliers": 5
+    "mean": 2.762,
+    "outliers": 6
    },
    "height": 320,
    "width": 480
   },
   "exif-edited.jpg": {
    "copymove": {
-    "blocks": 173303,
+    "blocks": 71364,
     "found": false,
     "votes": 1
    },
    "ela": {
     "box": [
-     32,
-     304,
-     464,
-     400
+     16,
+     272,
+     96,
+     304
     ],
     "cells": 750,
-    "mean": 1.95,
-    "outliers": 7
+    "mean": 2.454,
+    "outliers": 5
    },
    "height": 410,
    "width": 480
   },
   "plain.jpg": {
    "copymove": {
-    "blocks": 1678,
+    "blocks": 106103,
     "found": false,
-    "votes": 2
+    "votes": 1
    },
    "ela": {
-    "box": [
-     448,
-     288,
-     464,
-     304
-    ],
+    "box": null,
     "cells": 600,
-    "mean": 1.689,
-    "outliers": 1
+    "mean": 3.879,
+    "outliers": 0
    },
    "height": 320,
    "width": 480
@@ -2846,19 +2801,19 @@
   "signed.pdf": null,
   "spliced.jpg": {
    "copymove": {
-    "blocks": 130512,
+    "blocks": 49145,
     "found": false,
     "votes": 1
    },
    "ela": {
     "box": [
-     272,
-     128,
-     288,
-     144
+     160,
+     80,
+     176,
+     96
     ],
     "cells": 600,
-    "mean": 2.309,
+    "mean": 2.635,
     "outliers": 1
    },
    "height": 320,
@@ -2866,20 +2821,15 @@
   },
   "texture.jpg": {
    "copymove": {
-    "blocks": 132466,
+    "blocks": 99244,
     "found": false,
-    "votes": 1
+    "votes": 0
    },
    "ela": {
-    "box": [
-     64,
-     128,
-     480,
-     320
-    ],
+    "box": null,
     "cells": 600,
-    "mean": 2.268,
-    "outliers": 7
+    "mean": 5.202,
+    "outliers": 0
    },
    "height": 320,
    "width": 480
@@ -2888,12 +2838,12 @@
  "proof": {
   "file": {
    "name": "plain.jpg",
-   "sha256": "2989bb99c8eb781fe7aa0702f0cdf699c0f7477bdee0ece9c92b7bf46f6e54f5",
-   "size": 27907
+   "sha256": "71559d8a9b551d5ad1cd409be98a49eccfc3ee2303723d604c0ec7ade5b236fa",
+   "size": 117301
   },
   "note": "parity — заметка",
   "proofid": 1,
-  "sig": "jS3ylOc_wW35ik69FW3a7TO-6V-OHoxyAEcZbHdcce9bd4yoTZTJNEdAjqT_qUPy5--dZL15PHprMZsodKOLCg",
+  "sig": "FoL5SW7NOaa3c5Ma0zVS1SegVarGcL01qxJqY3GuR5zk8u3KEhI1xatVorhBmFVcXZH-U4z5qXEb_4G1GGsIAg",
   "signed_at": "2026-12-07T10:00:00Z",
   "signer": {
    "id": "56475aa75463474c",
@@ -2907,12 +2857,12 @@
    {
     "file": {
      "name": "plain.jpg",
-     "sha256": "2989bb99c8eb781fe7aa0702f0cdf699c0f7477bdee0ece9c92b7bf46f6e54f5",
-     "size": 27907
+     "sha256": "71559d8a9b551d5ad1cd409be98a49eccfc3ee2303723d604c0ec7ade5b236fa",
+     "size": 117301
     },
     "note": "parity — заметка",
     "proofid": 1,
-    "sig": "jS3ylOc_wW35ik69FW3a7TO-6V-OHoxyAEcZbHdcce9bd4yoTZTJNEdAjqT_qUPy5--dZL15PHprMZsodKOLCg",
+    "sig": "FoL5SW7NOaa3c5Ma0zVS1SegVarGcL01qxJqY3GuR5zk8u3KEhI1xatVorhBmFVcXZH-U4z5qXEb_4G1GGsIAg",
     "signed_at": "2026-12-07T10:00:00Z",
     "signer": {
      "id": "56475aa75463474c",
@@ -2923,12 +2873,12 @@
    {
     "file": {
      "name": "plain.png",
-     "sha256": "c5e4b9a526010231eadcede3ca00a3520cd74d6646165ec818a13d695be3e2a7",
-     "size": 246394
+     "sha256": "df8e2a02a6fbe02627a65053179da27b8055d429c621f21dcb67498777b4ca4f",
+     "size": 519854
     },
     "note": "",
     "proofid": 1,
-    "sig": "jCbrRxd7uRpZDgyxptwSmjH0JGZTUZ9Ukc_SPJ0L1RgZxGPPAWDUneWUks36HanP4VVDxC2zybFbB0uj8SMRAg",
+    "sig": "ZvRuuJNdv-zTs9V2Ba2ejDkC12l3CIfksXdbW6ZzpK0ILbAYbMQYyN-in12uRIifBThmQ85palJOmTLaUnUuDA",
     "signed_at": "2026-12-07T10:00:00Z",
     "signer": {
      "id": "56475aa75463474c",

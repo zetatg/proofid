@@ -18,7 +18,6 @@ import datetime
 import hashlib
 import io
 import json
-import random
 import struct
 import subprocess
 import sys
@@ -30,7 +29,7 @@ from cryptography import x509
 from cryptography.hazmat.primitives import hashes, serialization
 from cryptography.hazmat.primitives.asymmetric import ec, rsa, utils
 from cryptography.x509.oid import NameOID
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
@@ -139,25 +138,12 @@ def c2pa_png(png, assertions, claim_extra, key, chain):
 
 
 # --- images ---------------------------------------------------------------------------------------
-def photo(seed=1, size=(640, 427)):
-    rnd = random.Random(seed)
-    im = Image.new("RGB", size)
-    d = ImageDraw.Draw(im)
-    for y in range(size[1]):   # sky-to-ground gradient
-        t = y / size[1]
-        d.line([(0, y), (size[0], y)], fill=(int(90 + 120 * t), int(140 + 60 * t), int(200 - 120 * t)))
-    for _ in range(40):
-        x, y, r = rnd.randrange(size[0]), rnd.randrange(size[1] // 2, size[1]), rnd.randrange(8, 40)
-        d.ellipse([x - r, y - r, x + r, y + r], fill=(rnd.randrange(40, 120), rnd.randrange(80, 160), rnd.randrange(30, 90)))
-    d.rectangle([380, 180, 520, 330], fill=(170, 60, 50)); d.polygon([(370, 180), (450, 120), (530, 180)], fill=(90, 40, 40))
-    noise = Image.effect_noise(size, 18).convert("RGB")
-    return Image.blend(im, noise, 0.08).filter(ImageFilter.SMOOTH)
+PHOTOS = ROOT / "tests" / "photos"
 
 
-def textured(seed):
-    """Like a real photo: the synthetic scene plus sensor-like grain."""
-    base = photo(seed)
-    return Image.blend(base, Image.effect_noise(base.size, 40).convert("RGB"), 0.22).filter(ImageFilter.GaussianBlur(0.6))
+def photo(name):
+    """A real photo (see tests/photos/CREDITS.md), already 640 x 427."""
+    return Image.open(PHOTOS / f"{name}.jpg").convert("RGB")
 
 
 def jpeg_bytes(im, q):
@@ -288,7 +274,7 @@ def main():
     cpem = lambda c: c.public_bytes(serialization.Encoding.PEM)
     (OUT / "test-root-ca.pem").write_bytes(cpem(root))
 
-    base = photo(1)
+    base = photo("apple-park")
     jpg = jpeg_bytes(base, 90)
     (OUT / "plain.jpg").write_bytes(jpg)
     b = io.BytesIO(); base.save(b, "PNG"); png = b.getvalue()
@@ -306,11 +292,11 @@ def main():
           ("c2pa.actions", {"actions": [{"action": "c2pa.created", "softwareAgent": {"name": "Test Image Model"},
            "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia"},
            {"action": "c2pa.converted", "softwareAgent": "Test Exporter"}]}, "cbor")]
-    (OUT / "c2pa-ai.jpg").write_bytes(c2pa_jpeg(jpeg_bytes(photo(2), 88), ai, {"dc:title": "c2pa-ai.jpg"}, leaf_key, chain))
+    (OUT / "c2pa-ai.jpg").write_bytes(c2pa_jpeg(jpeg_bytes(photo("meta-hq"), 88), ai, {"dc:title": "c2pa-ai.jpg"}, leaf_key, chain))
 
     t = bytearray(cam)
     sos = t.index(b"\xff\xda")
-    for k in range(sos + 400, sos + 460):
+    for k in range(sos + 20000, sos + 20016):   # mid-scan, so browsers still decode it
         t[k] ^= 0x5A
     (OUT / "c2pa-tampered.jpg").write_bytes(bytes(t))
     (OUT / "c2pa-forged.jpg").write_bytes(c2pa_jpeg(jpg, camera, {"dc:title": "c2pa-camera.jpg"}, leaf_key, chain, tamper_claim=True))
@@ -323,16 +309,16 @@ def main():
     (OUT / "signed-tampered.pdf").write_bytes(pdf_with_signature(pem(rsa_key), cpem(rsa_cert), cpem(root), tamper=True))
 
     # pixel forensics
-    im = textured(11)
+    im = photo("google-campus")
     (OUT / "texture.jpg").write_bytes(jpeg_bytes(im, 92))
     cm = im.copy(); cm.paste(im.crop((80, 260, 180, 340)), (420, 40))
     (OUT / "copymove.jpg").write_bytes(jpeg_bytes(cm, 92))
-    other = Image.open(io.BytesIO(jpeg_bytes(textured(4), 55)))
-    sp = Image.open(io.BytesIO(jpeg_bytes(textured(5), 95))).convert("RGB")
+    other = Image.open(io.BytesIO(jpeg_bytes(photo("apple-park"), 55)))
+    sp = Image.open(io.BytesIO(jpeg_bytes(photo("salesforce-tower"), 95))).convert("RGB")
     sp.paste(other.crop((100, 100, 260, 220)), (60, 60))
     (OUT / "spliced.jpg").write_bytes(jpeg_bytes(sp, 95))
     # metadata forensics
-    cam_im = textured(21)
+    cam_im = photo("meta-1-hacker-way")
     custom = [[max(1, min(255, int(v * 0.55 + (i % 7)))) for i, v in enumerate(range(2, 130, 2))]] * 2
     raw = io.BytesIO(); cam_im.save(raw, "JPEG", qtables=custom); raw = raw.getvalue()
     th = io.BytesIO(); cam_im.resize((160, 107)).save(th, "JPEG", quality=70)
@@ -344,7 +330,7 @@ def main():
     ed0 = [_a(0x010F, "Canon"), _a(0x0110, "Canon EOS R6"), _a(0x0131, "Adobe Photoshop 25.0 (Windows)"), _a(0x0132, "2026:11:21 22:40:57")]
     (OUT / "exif-edited.jpg").write_bytes(with_app(ed, (0xE1, b"Exif\0\0" + exif_block(ed0, ex0, th.getvalue())),
                                                    (0xE1, b"http://ns.adobe.com/xap/1.0/\0" + XMP_EDITED.encode())))
-    (OUT / "ai-sd.png").write_bytes(png_with_text(png, [("parameters", "a cozy cabin in the mountains, golden hour\n"
+    (OUT / "ai-sd.png").write_bytes(png_with_text(png, [("parameters", "aerial view of a ring-shaped tech campus, golden hour\n"
         "Steps: 30, Sampler: DPM++ 2M Karras, CFG scale: 7, Seed: 1234567, Model: sdxl_base_1.0")]))
     print("wrote", len(list(OUT.iterdir())), "fixtures")
 

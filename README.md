@@ -98,6 +98,8 @@ node --test tests/*.test.mjs
 
 The Python package (`proofid/`) and the browser modules (`docs/*.js`) implement the same checks and give byte-identical reports; the tests compare them on every fixture. The C2PA and PDF code is independently checked with OpenSSL and the `cryptography` package. The EXIF reader comes from [geotrace](https://github.com/zetatg/geotrace).
 
+The sample and test images are real photos of tech company headquarters from Wikimedia Commons (CC0, CC BY 2.0 and CC BY 3.0); `tests/make_fixtures.py` adds the fake signatures, metadata and edits. Credits are in [`tests/photos/CREDITS.md`](tests/photos/CREDITS.md).
+
 The web app is plain HTML, CSS and ES modules in `docs/`, with no build step: `app.js` is the interface, `app.css` the design (Inter, under the SIL Open Font License, embedded), `i18n.js` the Russian translation.
 
 ## Contributors
