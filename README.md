@@ -1,16 +1,22 @@
 # ProofID
 
-**Is this file what it claims to be?** Drop a photo or a PDF and ProofID reads its Content Credentials and digital signatures, looks for editing traces in the metadata and the pixels, and checks a public registry of signed files. Then it stamps a verdict on the case file and shows you why.
+**Is this file what it claims to be?** Drop a photo or a PDF and ProofID runs six checks: integrity, signature, provenance, metadata, pixels and a public registry of signed files. Then it gives one verdict and shows you why.
 
 Everything runs in your browser. Nothing is uploaded.
 
 **Web app:** https://zetatg.github.io/proofid/ · **CLI:** `pip install -e ".[pixels]"`
 
-![ProofID case file for an edited photo](docs/screenshot.jpg)
+![ProofID on a phone: home, a result, the clone map and signing](docs/screenshot-mobile.jpg)
+
+![ProofID on a desktop: the result for a photo edited after it was signed](docs/screenshot.jpg)
+
+The same app works on phones and desktops, in dark and light, in English and Russian. On a desktop you can drop a file anywhere on the page.
 
 ## What it checks
 
-| Exhibit | What ProofID looks at |
+Every result shows six checks, each as a shape and a word (passed, unclear, failed, or doesn't apply), and the evidence behind them.
+
+| Evidence | What ProofID looks at |
 |---|---|
 | **Content Credentials (C2PA)** | Finds the manifest in JPEG (APP11) and PNG (`caBX`), verifies the COSE signature and certificate, re-hashes the image and every statement, and reads the history: which camera or app made it, edits, ingredients, author, and whether it says *made by AI*. |
 | **Digital signatures (PDF)** | Every signature field: verifies the CMS signature, checks that the signed bytes are unchanged, walks the certificate chain, and notices content added after signing. Kazakh/Russian **GOST** signatures (eGov, NCALayer) are detected and reported as not checkable here. |
@@ -20,7 +26,7 @@ Everything runs in your browser. Nothing is uploaded.
 
 ## Verdicts
 
-| Stamp | Meaning |
+| Verdict | Meaning |
 |---|---|
 | **VERIFIED** | A valid signature, credential or registered proof covers this exact file, and nothing contradicts it. |
 | **ALTERED** | Something signed this file, but the file no longer matches it. |
@@ -32,7 +38,7 @@ A verdict is evidence, not a ruling. Every one comes with its reasons.
 
 ## Sign your own files
 
-Make a key once (in the **Sign** tab or with `proofid keygen`), then sign any file: a photo, a diploma, a contract. The `.proof` records the file's SHA-256, your name, the time and an optional note, signed with Ed25519. Anyone can drop the file and its proof on the Verify page.
+Make a key once (on the **Sign** screen or with `proofid keygen`), then sign any file: a photo, a diploma, a contract. The `.proof` records the file's SHA-256, your name, the time and an optional note, signed with Ed25519. Anyone can check the file together with its proof in ProofID.
 
 To **publish** a proof so the file verifies on its own:
 
@@ -92,7 +98,7 @@ node --test tests/*.test.mjs
 
 The Python package (`proofid/`) and the browser modules (`docs/*.js`) implement the same checks and give byte-identical reports; the tests compare them on every fixture. The C2PA and PDF code is independently checked with OpenSSL and the `cryptography` package. The EXIF reader comes from [geotrace](https://github.com/zetatg/geotrace).
 
-Fonts: Bitter, Source Sans 3 and Anonymous Pro, under the SIL Open Font License (`docs/fonts/OFL.txt`).
+The web app is plain HTML, CSS and ES modules in `docs/`, with no build step: `app.js` is the interface, `app.css` the design (Inter, under the SIL Open Font License, embedded), `i18n.js` the Russian translation.
 
 ## Contributors
 
