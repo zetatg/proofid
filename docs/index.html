@@ -2,12 +2,16 @@
 <html lang="en" data-theme="paper">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#13121B" media="(max-width: 599px)">
 <title>ProofID: is this file what it claims to be?</title>
 <meta name="description" content="Check photos and PDFs for Content Credentials, digital signatures, metadata edits and cloned pixels. Sign your own files. Everything runs in your browser.">
 <link rel="icon" href="logo.svg">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css" media="(min-width: 600px)">
+<link rel="stylesheet" href="mobile.css" media="(max-width: 599px)">
+<style>@media (min-width: 600px) { #m { display: none; } }</style>
 <script>try { const t = localStorage.getItem("proofid.theme"); if (t) document.documentElement.dataset.theme = t; if (localStorage.getItem("proofid.lang") === "ru") document.documentElement.lang = "ru"; } catch {}</script>
+<script>try { document.documentElement.dataset.mt = JSON.parse(localStorage.getItem("proofid.mtheme") || '"dark"') === "light" ? "light" : "dark"; } catch { document.documentElement.dataset.mt = "dark"; }</script>
 </head>
 <body>
 <header class="top">
@@ -78,7 +82,9 @@
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div id="m"></div>
 <script type="module" src="i18n.js"></script>
 <script type="module" src="app.js"></script>
+<script type="module" src="mobile.js"></script>
 </body>
 </html>
